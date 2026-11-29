@@ -1,0 +1,99 @@
+{
+  "articles": [
+    {
+      "end_bp": 950,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 209,
+      "title": "Initial Impressions from the Auburn Game",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87370/alabama-football-5-initial-impressions-from-the-auburn-game",
+      "words": 1227
+    },
+    {
+      "end_bp": 1617,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 950,
+      "title": "Postgame Thread: Alabama chokes away a playoff spot",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87358/postgame-thread-alabama-chokes-away-a-playoff-spot",
+      "words": 1137
+    },
+    {
+      "end_bp": 8669,
+      "kind": "article",
+      "read_minutes": 28,
+      "source": "Hacker News — front page",
+      "start_bp": 1617,
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "topic": "ai-ds",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "words": 6427
+    },
+    {
+      "end_bp": 9356,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — front page",
+      "start_bp": 8669,
+      "title": "Your family should have a shared two-factor authentication code",
+      "topic": "ai-ds",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "words": 989
+    },
+    {
+      "end_bp": 9884,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Marginal Revolution",
+      "start_bp": 9356,
+      "title": "Can America grow its way out of debt?",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
+      "words": 651
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9884,
+      "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
+      "words": 19
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9884,
+      "title": "History vs. Housing: Juneau Shows How Hard Tackling Affordability Can Be",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/11/29/us/politics/affordable-housing-historical-preservation-juneau-alaska.html",
+      "words": 32
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9884,
+      "title": "Storm Blows Tarp Off Kennedy Center, Exposing Where Trump’s Name Was Removed",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/11/27/us/politics/kennedy-center-trump-name-tarp.html",
+      "words": 35
+    }
+  ],
+  "date": "2026-11-29",
+  "file": "2026-11-29-sunday.epub",
+  "read_minutes": 45,
+  "sha1": "744b852d23e8d52fe7889ec5167390a361f289fd",
+  "size": 143327,
+  "title": "Morning Feed - Sunday",
+  "weekday": "sunday"
+}
