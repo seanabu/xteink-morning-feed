@@ -1,0 +1,209 @@
+{
+  "articles": [
+    {
+      "end_bp": 1811,
+      "kind": "article",
+      "read_minutes": 23,
+      "source": "Derek Thompson",
+      "start_bp": 181,
+      "title": "My 17 Favorite Books of 2026",
+      "topic": "econ-politics",
+      "url": "https://www.derekthompson.org/p/my-17-favorite-books-of-2026",
+      "words": 5347
+    },
+    {
+      "end_bp": 2772,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Hacker News — front page",
+      "start_bp": 1811,
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "topic": "ai-ds",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "words": 1989
+    },
+    {
+      "end_bp": 3002,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Hacker News — front page",
+      "start_bp": 2772,
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "topic": "ai-ds",
+      "url": "https://weights-as-code.pages.dev/",
+      "words": 734
+    },
+    {
+      "end_bp": 3271,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Simon Willison",
+      "start_bp": 3002,
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "topic": "ai",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "words": 645
+    },
+    {
+      "end_bp": 3752,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Latent Space",
+      "start_bp": 3271,
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/canva/",
+      "words": 1296
+    },
+    {
+      "end_bp": 4024,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 3752,
+      "title": "Jumbo Package: Alabama falls to 13th in the polls after Auburn debacle",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/jumbo-package/87422/alabama-football-falls-to-13th-in-the-polls-after-auburn-loss",
+      "words": 857
+    },
+    {
+      "end_bp": 6761,
+      "kind": "article",
+      "read_minutes": 28,
+      "source": "Latent Space",
+      "start_bp": 4024,
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "words": 6416
+    },
+    {
+      "end_bp": 7018,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Interconnects",
+      "start_bp": 6761,
+      "title": "My recent talks on the state of post-training & open models",
+      "topic": "ai",
+      "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "words": 714
+    },
+    {
+      "end_bp": 7926,
+      "kind": "article",
+      "read_minutes": 14,
+      "source": "One Useful Thing",
+      "start_bp": 7018,
+      "title": "The Organizational AI Gap",
+      "topic": "ai",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "words": 3313
+    },
+    {
+      "end_bp": 8466,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Noahpinion",
+      "start_bp": 7926,
+      "title": "Why rabbits?",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/why-rabbits-0d2",
+      "words": 1948
+    },
+    {
+      "end_bp": 9334,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "The Argument",
+      "start_bp": 8466,
+      "title": "Chekhov’s housing crisis",
+      "topic": "politics",
+      "url": "https://www.theargumentmag.com/p/chekhovs-housing-crisis",
+      "words": 2464
+    },
+    {
+      "end_bp": 9717,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 9334,
+      "title": "14 “baffled” graphs from the Auburn game",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-stats/87383/14-baffled-graphs-from-the-auburn-game",
+      "words": 1360
+    },
+    {
+      "end_bp": 9927,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Marginal Revolution",
+      "start_bp": 9717,
+      "title": "Will Everything Be Cracked?",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked",
+      "words": 738
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9927,
+      "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+      "words": 28
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9927,
+      "title": "What the Senate Rumble Between Schumer and Van Hollen Means for Democrats",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html",
+      "words": 16
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9927,
+      "title": "A White House Ally Could Soon Assume Watchdog Role",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
+      "words": 27
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9927,
+      "title": "Judge Delays Execution of Fort Hood Shooter",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+      "words": 30
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9927,
+      "title": "For L.A. Mayor Karen Bass, Relief and a Few Regrets",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html",
+      "words": 38
+    }
+  ],
+  "date": "2026-11-30",
+  "file": "2026-11-30-monday.epub",
+  "read_minutes": 121,
+  "sha1": "8ab7963ce53e41725c9352df1be6a615e914d745",
+  "size": 718700,
+  "title": "Morning Feed - Monday",
+  "weekday": "monday"
+}
