@@ -1,0 +1,154 @@
+{
+  "articles": [
+    {
+      "end_bp": 608,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Hacker News — front page",
+      "start_bp": 150,
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "topic": "ai-ds",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "words": 1235
+    },
+    {
+      "end_bp": 1749,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "Hacker News — front page",
+      "start_bp": 608,
+      "title": "Warren Buffett has died",
+      "topic": "ai-ds",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "words": 2610
+    },
+    {
+      "end_bp": 3459,
+      "kind": "article",
+      "read_minutes": 23,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 1749,
+      "title": "Random Thoughts Week 13: “We Weren’t Ready To Play”",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87330/random-thoughts-week-13-we-werent-ready-to-play",
+      "words": 5313
+    },
+    {
+      "end_bp": 3957,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 3459,
+      "title": "Jumbo Package: Doom and Gloom in Tuscaloosa",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87498/jumbo-package-doom-and-gloom-in-tuscaloosa",
+      "words": 1491
+    },
+    {
+      "end_bp": 6708,
+      "kind": "article",
+      "read_minutes": 23,
+      "source": "Latent Space",
+      "start_bp": 3957,
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "words": 5272
+    },
+    {
+      "end_bp": 7484,
+      "kind": "article",
+      "read_minutes": 10,
+      "source": "Statistical Modeling",
+      "start_bp": 6708,
+      "title": "Democracy and political equality as spoils of colonialism",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/01/democracy-and-political-equality-as-spoils-of-colonialism/",
+      "words": 2235
+    },
+    {
+      "end_bp": 8762,
+      "kind": "article",
+      "read_minutes": 14,
+      "source": "Silver Bulletin",
+      "start_bp": 7484,
+      "title": "The media has newsletter envy",
+      "topic": "politics",
+      "url": "https://www.natesilver.net/p/the-media-has-newsletter-envy",
+      "words": 3224
+    },
+    {
+      "end_bp": 9901,
+      "kind": "article",
+      "read_minutes": 12,
+      "source": "The Dispatch",
+      "start_bp": 8762,
+      "title": "Trump’s Foreign Policy of One",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-national-security/trump-jensen-huang-xi-putin-personal-relationships/",
+      "words": 2819
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Upshot",
+      "start_bp": 9901,
+      "title": "Colorado Starts an Effort to Provide Health Care Cost Transparency",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/01/business/health-care-prices-doctors-hospitals.html",
+      "words": 30
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9901,
+      "title": "Commission Pushes to Create a National Museum on Asian American History",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/02/us/politics/smithsonian-asian-american-pacific-islander-museum.html",
+      "words": 29
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9901,
+      "title": "Trump Removes Longtime Sanctions on Azerbaijan",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/trump-sanctions-azerbaijan.html",
+      "words": 27
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9901,
+      "title": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
+      "words": 35
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9901,
+      "title": "Vance Says Republicans Sent Message Only ‘Communists’ Could Fix Health Care",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/01/us/politics/vance-republicans-health-care-alabama.html",
+      "words": 28
+    }
+  ],
+  "date": "2026-12-02",
+  "file": "2026-12-02-wednesday.epub",
+  "read_minutes": 104,
+  "sha1": "0f3b225c0d00463874e2dd8971916aac47afb70e",
+  "size": 700924,
+  "title": "Morning Feed - Wednesday",
+  "weekday": "wednesday"
+}
