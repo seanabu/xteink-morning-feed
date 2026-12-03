@@ -1,0 +1,154 @@
+{
+  "articles": [
+    {
+      "end_bp": 1385,
+      "kind": "article",
+      "read_minutes": 13,
+      "source": "Worse on Purpose",
+      "start_bp": 122,
+      "title": "Insurance You Can't Afford To Use",
+      "topic": "business",
+      "url": "https://www.worseonpurpose.com/p/should-i-file-a-car-insurance-claim",
+      "words": 2983
+    },
+    {
+      "end_bp": 1776,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Hacker News — front page",
+      "start_bp": 1385,
+      "title": "What to Make of the NSA Advisory",
+      "topic": "ai-ds",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "words": 1175
+    },
+    {
+      "end_bp": 2953,
+      "kind": "article",
+      "read_minutes": 19,
+      "source": "Hacker News — front page",
+      "start_bp": 1776,
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "topic": "ai-ds",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "words": 4296
+    },
+    {
+      "end_bp": 3229,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 2953,
+      "title": "Tide Embarrassed By Miami 101-68",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/87607/tide-embarrassed-by-miami-101-68",
+      "words": 1102
+    },
+    {
+      "end_bp": 6697,
+      "kind": "article",
+      "read_minutes": 31,
+      "source": "Latent Space",
+      "start_bp": 3229,
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "words": 7086
+    },
+    {
+      "end_bp": 8883,
+      "kind": "article",
+      "read_minutes": 35,
+      "source": "Interconnects",
+      "start_bp": 6697,
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "topic": "ai",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "words": 8022
+    },
+    {
+      "end_bp": 9675,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Noahpinion",
+      "start_bp": 8883,
+      "title": "Democrats must reject degrowth",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/democrats-must-reject-degrowth",
+      "words": 2095
+    },
+    {
+      "end_bp": 9923,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Marginal Revolution",
+      "start_bp": 9675,
+      "title": "The Great Levelling",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-levelling",
+      "words": 746
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Upshot",
+      "start_bp": 9923,
+      "title": "School Phone Ban Benefits Extend Well Beyond Test Scores, New Data Shows",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/03/upshot/school-phone-bans-results.html",
+      "words": 20
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9923,
+      "title": "U.S. Population to Shrink in 2026 From Reduced Immigration, Report Finds",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/02/us/us-population-decline-immigration-report.html",
+      "words": 26
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9923,
+      "title": "The Woman at the Center of the Nvidia Spy Saga",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+      "words": 24
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9923,
+      "title": "Could a Supreme Court Case Revive Gun Control as a Political Issue?",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/03/us/politics/ar15-assault-rifle-ban-supreme-court.html",
+      "words": 33
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9923,
+      "title": "Nvidia Scandal Prompts Focus on How Best to Counter China on A.I.",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+      "words": 36
+    }
+  ],
+  "date": "2026-12-03",
+  "file": "2026-12-03-thursday.epub",
+  "read_minutes": 120,
+  "sha1": "10389daa1438ff5b79f27d0ba387b7d93c981b42",
+  "size": 486469,
+  "title": "Morning Feed - Thursday",
+  "weekday": "thursday"
+}
