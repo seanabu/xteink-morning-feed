@@ -1,0 +1,220 @@
+{
+  "articles": [
+    {
+      "end_bp": 941,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "Derek Thompson",
+      "start_bp": 190,
+      "title": "The Hidden Cost of Getting Everything Right",
+      "topic": "econ-politics",
+      "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine",
+      "words": 2485
+    },
+    {
+      "end_bp": 1234,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — front page",
+      "start_bp": 941,
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "topic": "ai-ds",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "words": 951
+    },
+    {
+      "end_bp": 1943,
+      "kind": "article",
+      "read_minutes": 12,
+      "source": "Hacker News — front page",
+      "start_bp": 1234,
+      "title": "An OS with no threads: The Actor Model",
+      "topic": "ai-ds",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "words": 2828
+    },
+    {
+      "end_bp": 3244,
+      "kind": "article",
+      "read_minutes": 12,
+      "source": "Hacker News — Show HN",
+      "start_bp": 1943,
+      "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
+      "topic": "ai-builds",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "words": 2700
+    },
+    {
+      "end_bp": 5346,
+      "kind": "article",
+      "read_minutes": 24,
+      "source": "Latent Space",
+      "start_bp": 3244,
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "words": 5427
+    },
+    {
+      "end_bp": 5561,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 5346,
+      "title": "Jumbo Package: Greg Byrne says Alabama fans “have a right to be upset.”",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/jumbo-package/87650/jumbo-package-greg-byrne-says-alabama-fans-have-a-right-to-be-upset",
+      "words": 810
+    },
+    {
+      "end_bp": 6277,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Hacker News — Show HN",
+      "start_bp": 5561,
+      "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "topic": "ai-builds",
+      "url": "https://github.com/giovantenne/nixorium",
+      "words": 1982
+    },
+    {
+      "end_bp": 6637,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 6277,
+      "title": "Jumbo Package: Kalen DeBoer wants “older” team, prioritizes juco defenders",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/jumbo-package/87613/alabama-football-kalen-deboer-wants-older-team-emphasizes-juco-defenders",
+      "words": 1370
+    },
+    {
+      "end_bp": 7448,
+      "kind": "article",
+      "read_minutes": 13,
+      "source": "Statistical Modeling",
+      "start_bp": 6637,
+      "title": "13 aspects of “the war on science”",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/04/the-war-on-science/",
+      "words": 2891
+    },
+    {
+      "end_bp": 7965,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Noahpinion",
+      "start_bp": 7448,
+      "title": "AI biosecurity: What can we do?",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/ai-biosecurity-what-can-we-do",
+      "words": 1907
+    },
+    {
+      "end_bp": 8474,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Strength In Numbers",
+      "start_bp": 7965,
+      "title": "The future of media belongs to the Sickos",
+      "topic": "politics-data",
+      "url": "https://www.gelliottmorris.com/p/2026-12-04-future-media-sickos",
+      "words": 1898
+    },
+    {
+      "end_bp": 9155,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Silver Bulletin",
+      "start_bp": 8474,
+      "title": "Could Senate Republicans turn on Trump?",
+      "topic": "politics",
+      "url": "https://www.natesilver.net/p/could-senate-republicans-turn-on",
+      "words": 2079
+    },
+    {
+      "end_bp": 9744,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "The Dispatch",
+      "start_bp": 9155,
+      "title": "Corporate America Is a Sitting Duck for Chinese Intelligence",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-national-security/nvidia-jensen-huang-testimony-chinese-espionage/",
+      "words": 2016
+    },
+    {
+      "end_bp": 9926,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "The Dispatch",
+      "start_bp": 9744,
+      "title": "The Nvidia Scandal Splinters the GOP",
+      "topic": "politics",
+      "url": "https://thedispatch.com/podcast/dispatch-podcast/the-nvidia-scandal-splinters-the-gop/",
+      "words": 722
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Economy",
+      "start_bp": 9926,
+      "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+      "words": 24
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Economy",
+      "start_bp": 9926,
+      "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+      "words": 24
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9926,
+      "title": "Naïve or Clueless? Jensen Huang’s Testimony Revealed Blind Spot on China",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+      "words": 35
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9926,
+      "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+      "words": 33
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9926,
+      "title": "The Key Moment of Jensen Huang’s Hearing",
+      "topic": "news",
+      "url": "https://www.nytimes.com/video/us/politics/100000011323372/the-key-moment-of-jensen-huangs-hearing.html",
+      "words": 37
+    }
+  ],
+  "date": "2026-12-04",
+  "file": "2026-12-04-friday.epub",
+  "read_minutes": 132,
+  "sha1": "efed96427c127792b2ec33b332603e6d1e670ef0",
+  "size": 649873,
+  "title": "Morning Feed - Friday",
+  "weekday": "friday"
+}
