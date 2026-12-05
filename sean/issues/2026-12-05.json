@@ -1,0 +1,143 @@
+{
+  "articles": [
+    {
+      "end_bp": 1417,
+      "kind": "article",
+      "read_minutes": 15,
+      "source": "Hacker News — Show HN",
+      "start_bp": 113,
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "topic": "ai-builds",
+      "url": "https://github.com/weavon/weavon",
+      "words": 3492
+    },
+    {
+      "end_bp": 1894,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — front page",
+      "start_bp": 1417,
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "topic": "ai-ds",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "words": 834
+    },
+    {
+      "end_bp": 2137,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — front page",
+      "start_bp": 1894,
+      "title": "FreeHand",
+      "topic": "ai-ds",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "words": 897
+    },
+    {
+      "end_bp": 4778,
+      "kind": "article",
+      "read_minutes": 24,
+      "source": "Latent Space",
+      "start_bp": 2137,
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "words": 5549
+    },
+    {
+      "end_bp": 9302,
+      "kind": "article",
+      "read_minutes": 86,
+      "source": "Latent Space",
+      "start_bp": 4778,
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "words": 19785
+    },
+    {
+      "end_bp": 9552,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Statistical Modeling",
+      "start_bp": 9302,
+      "title": "That Freakonomics prediction of “30 years of global cooling” . . . How’s that going??  And will they ever take the opportunity to learn from their error?",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/05/that-freakonomics-prediction-of-30-years-of-global-cooling-hows-that-going/",
+      "words": 806
+    },
+    {
+      "end_bp": 9932,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "The Dispatch",
+      "start_bp": 9552,
+      "title": "Our Best Stuff From a Bad Week for Jensen Huang",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/weekly/jensen-huang-nvidia-republicans-trump/",
+      "words": 1214
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9932,
+      "title": "Fact-Checking Trump’s Statements on A.I.",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/trump-fact-check-ai.html",
+      "words": 23
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9932,
+      "title": "How Guantánamo Lawyers Ended Up at Nidal Hasan’s Last Court Hearing",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/guantanamo-nidal-hasan-fort-hood-court-hearing.html",
+      "words": 22
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9932,
+      "title": "Army Set to Execute Nidal Hasan, Fort Hood Shooter, by Firing Squad",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/05/us/politics/execution-nidal-hasan-firing-squad-fort-hood.html",
+      "words": 28
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9932,
+      "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
+      "words": 24
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9932,
+      "title": "Ava DuVernay on Tackling 160 Years of History in ’14th’",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/05/movies/ava-duvernay-14th-netflix.html",
+      "words": 27
+    }
+  ],
+  "date": "2026-12-05",
+  "file": "2026-12-05-saturday.epub",
+  "read_minutes": 142,
+  "sha1": "79b0b8db8067bd70b942f59133eb9540c593caff",
+  "size": 485077,
+  "title": "Morning Feed - Saturday",
+  "weekday": "saturday"
+}
