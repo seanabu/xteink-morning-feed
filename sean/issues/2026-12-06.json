@@ -1,0 +1,110 @@
+{
+  "articles": [
+    {
+      "end_bp": 1565,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Latent Space",
+      "start_bp": 308,
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "words": 684
+    },
+    {
+      "end_bp": 3524,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Hacker News — front page",
+      "start_bp": 1565,
+      "title": "LLM UI Smells and How to Avoid Them",
+      "topic": "ai-ds",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "words": 1337
+    },
+    {
+      "end_bp": 8230,
+      "kind": "article",
+      "read_minutes": 14,
+      "source": "Hacker News — front page",
+      "start_bp": 3524,
+      "title": "The bitter lesson for agent memory",
+      "topic": "ai-ds",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "words": 3175
+    },
+    {
+      "end_bp": 9653,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Statistical Modeling",
+      "start_bp": 8230,
+      "title": "“What Makes a Great Composer?  A Data-Driven Exploration of Music History”",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/06/what-makes-a-great-composer-a-data-driven-exploration-of-music-history/",
+      "words": 1159
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9653,
+      "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+      "words": 35
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9653,
+      "title": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
+      "words": 37
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9653,
+      "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
+      "words": 25
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9653,
+      "title": "Here’s the latest.",
+      "topic": "news",
+      "url": "https://www.nytimes.com/live/2026/12/06/us/chuck-schumer-retiring/heres-the-latest",
+      "words": 32
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9653,
+      "title": "A Timeline of Chuck Schumer’s Long Political Career",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
+      "words": 31
+    }
+  ],
+  "date": "2026-12-06",
+  "file": "2026-12-06-sunday.epub",
+  "read_minutes": 28,
+  "sha1": "ad7eeea2e6c766ce18fe7f1bb1337430a06db0d6",
+  "size": 139160,
+  "title": "Morning Feed - Sunday",
+  "weekday": "sunday"
+}
