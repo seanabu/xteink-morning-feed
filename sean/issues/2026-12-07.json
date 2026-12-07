@@ -1,0 +1,176 @@
+{
+  "articles": [
+    {
+      "end_bp": 1076,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Hacker News — front page",
+      "start_bp": 330,
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "topic": "ai-ds",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "words": 1068
+    },
+    {
+      "end_bp": 2162,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Hacker News — front page",
+      "start_bp": 1076,
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "topic": "ai-ds",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "words": 653
+    },
+    {
+      "end_bp": 2666,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 2162,
+      "title": "Jumbo Package: Alabama has a bowl game, but do they have a coach?",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/jumbo-package/87706/alabama-football-has-a-bowl-game-but-do-they-have-a-coach",
+      "words": 796
+    },
+    {
+      "end_bp": 3202,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 2666,
+      "title": "Gasparilla Bowl Opening Odds: Alabama Crimson Tide vs Cincinnati Bearcats; Cover or Not?",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87660/gasparilla-bowl-opening-odds-alabama-crimson-tide-vs-cincinnati-bearcats-cover-or-not",
+      "words": 929
+    },
+    {
+      "end_bp": 4388,
+      "kind": "article",
+      "read_minutes": 10,
+      "source": "Hacker News — Show HN",
+      "start_bp": 3202,
+      "title": "Show HN: German Enigma Machine Walkthrough",
+      "topic": "ai-builds",
+      "url": "https://raemond.com/enigma/",
+      "words": 2233
+    },
+    {
+      "end_bp": 5280,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Interconnects",
+      "start_bp": 4388,
+      "title": "RSI's human factors",
+      "topic": "ai",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "words": 1364
+    },
+    {
+      "end_bp": 6060,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Third Apron",
+      "start_bp": 5280,
+      "title": "Sacramento Kings 2027 Trade Deadline Preview",
+      "topic": "nba",
+      "url": "https://www.thirdapron.com/p/sacramento-kings-2027-trade-deadline",
+      "words": 1149
+    },
+    {
+      "end_bp": 7739,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Latent Space",
+      "start_bp": 6060,
+      "title": "The Case for AI Systems Engineering",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/aisys/",
+      "words": 1516
+    },
+    {
+      "end_bp": 9403,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "The Argument",
+      "start_bp": 7739,
+      "title": "Everyone wants to be the underdog",
+      "topic": "politics",
+      "url": "https://www.theargumentmag.com/p/everyone-wants-to-be-the-underdog",
+      "words": 2173
+    },
+    {
+      "end_bp": 9836,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Marginal Revolution",
+      "start_bp": 9403,
+      "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery",
+      "words": 611
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9836,
+      "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
+      "words": 25
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9836,
+      "title": "Gov. Andy Beshear of Kentucky Sounds Off on 2028 Presidential Race",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/andy-beshear-kentucky-interview.html",
+      "words": 18
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9836,
+      "title": "Trump Team Raised Over $250 Million in His First Year From Secret Donors",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/trump-fund-raising-secret-donors.html",
+      "words": 26
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9836,
+      "title": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
+      "words": 30
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9836,
+      "title": "Haley Stevens, Democratic Outcast, Plans to Meet With Trump",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/07/us/politics/haley-stevens-trump-meeting.html",
+      "words": 36
+    }
+  ],
+  "date": "2026-12-07",
+  "file": "2026-12-07-monday.epub",
+  "read_minutes": 55,
+  "sha1": "d62b66a7b6077317b405069bd9e5fde2c39a0fb2",
+  "size": 445362,
+  "title": "Morning Feed - Monday",
+  "weekday": "monday"
+}
