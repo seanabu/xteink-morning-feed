@@ -1,0 +1,154 @@
+{
+  "articles": [
+    {
+      "end_bp": 578,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Hacker News — front page",
+      "start_bp": 206,
+      "title": "Tell HN: Ten years ago I asked HN for help",
+      "topic": "ai-ds",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "words": 604
+    },
+    {
+      "end_bp": 1047,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — front page",
+      "start_bp": 578,
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "topic": "ai-ds",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "words": 805
+    },
+    {
+      "end_bp": 1821,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Latent Space",
+      "start_bp": 1047,
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/time-travel/",
+      "words": 1107
+    },
+    {
+      "end_bp": 2241,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 1821,
+      "title": "Alabama Basketball vs Houston: 3 Keys, How to Watch",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/87749/alabama-basketball-vs-houston-3-keys-how-to-watch",
+      "words": 948
+    },
+    {
+      "end_bp": 3049,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 2241,
+      "title": "Jumbo Package: Alabama Football has a no-good, very-bad day",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87746/jumbo-package-alabama-football-has-a-no-good-very-bad-day",
+      "words": 1863
+    },
+    {
+      "end_bp": 7963,
+      "kind": "article",
+      "read_minutes": 28,
+      "source": "Latent Space",
+      "start_bp": 3049,
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "words": 6367
+    },
+    {
+      "end_bp": 9502,
+      "kind": "article",
+      "read_minutes": 12,
+      "source": "The Dispatch",
+      "start_bp": 7963,
+      "title": "A Seaplane, an Influencer, and a Dream of Free Cuba",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-national-security/steven-mylrea-social-media-cuba-flyover/",
+      "words": 2780
+    },
+    {
+      "end_bp": 9879,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "The Dispatch",
+      "start_bp": 9502,
+      "title": "Juntos Wrapped: What 2026 Looked Like Across the Country",
+      "topic": "politics",
+      "url": "https://thedispatch.com/article/juntos-wrapped-2026/",
+      "words": 756
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Upshot",
+      "start_bp": 9879,
+      "title": "Why Even College-Educated Workers Are Falling Behind",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html",
+      "words": 30
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9879,
+      "title": "Meta Ends Confidentiality Agreements for Data Center Projects",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/07/technology/meta-data-center-nda.html",
+      "words": 26
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Economy",
+      "start_bp": 9879,
+      "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+      "words": 24
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9879,
+      "title": "Republicans With 2028 Aspirations Splinter Over Nvidia Scandal",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
+      "words": 32
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9879,
+      "title": "Ocasio-Cortez returned to a familiar restaurant for her Senate announcement.",
+      "topic": "news",
+      "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/ocasio-cortez-returned-to-a-familiar-restaurant-for-her-senate-announcement",
+      "words": 21
+    }
+  ],
+  "date": "2026-12-08",
+  "file": "2026-12-08-tuesday.epub",
+  "read_minutes": 67,
+  "sha1": "b7eb53aefa2f3ba16a09d928ca4297f17d097afc",
+  "size": 380478,
+  "title": "Morning Feed - Tuesday",
+  "weekday": "tuesday"
+}
