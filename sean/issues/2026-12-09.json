@@ -1,0 +1,165 @@
+{
+  "articles": [
+    {
+      "end_bp": 1023,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "Worse on Purpose",
+      "start_bp": 118,
+      "title": "Who Makes Your Suitcase?",
+      "topic": "business",
+      "url": "https://www.worseonpurpose.com/p/who-makes-luggage",
+      "words": 2527
+    },
+    {
+      "end_bp": 1921,
+      "kind": "article",
+      "read_minutes": 16,
+      "source": "Hacker News — front page",
+      "start_bp": 1023,
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "topic": "ai-ds",
+      "url": "https://weightspacelabs.ai/theta/",
+      "words": 3705
+    },
+    {
+      "end_bp": 2930,
+      "kind": "article",
+      "read_minutes": 16,
+      "source": "Hacker News — front page",
+      "start_bp": 1921,
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "topic": "ai-ds",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "words": 3723
+    },
+    {
+      "end_bp": 3245,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Simon Willison",
+      "start_bp": 2930,
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "topic": "ai",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "words": 705
+    },
+    {
+      "end_bp": 6062,
+      "kind": "article",
+      "read_minutes": 35,
+      "source": "Latent Space",
+      "start_bp": 3245,
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "words": 8128
+    },
+    {
+      "end_bp": 7416,
+      "kind": "article",
+      "read_minutes": 25,
+      "source": "Statistical Modeling",
+      "start_bp": 6062,
+      "title": "Our next 365 scheduled posts",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/09/our-next-365-scheduled-posts/",
+      "words": 5644
+    },
+    {
+      "end_bp": 8421,
+      "kind": "article",
+      "read_minutes": 15,
+      "source": "Noahpinion",
+      "start_bp": 7416,
+      "title": "America needs safe subways",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
+      "words": 3450
+    },
+    {
+      "end_bp": 9712,
+      "kind": "article",
+      "read_minutes": 23,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 8421,
+      "title": "Random Thoughts Post-Season: Conference Championship Games Take a Final Bow",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87334/random-thoughts-post-season-conference-championship-games-take-a-final-bow",
+      "words": 5361
+    },
+    {
+      "end_bp": 9933,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Marginal Revolution",
+      "start_bp": 9712,
+      "title": "The Inferiority of Non-Inferiority Drug Approval",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-inferiority-of-non-inferiority-drug-approval.html?utm_source=rss&utm_medium=rss&utm_campaign=the-inferiority-of-non-inferiority-drug-approval",
+      "words": 750
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9933,
+      "title": "These Documents Are Missing From the Epstein Files",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+      "words": 32
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Upshot",
+      "start_bp": 9933,
+      "title": "What Can Democrats Do to Make Raising a Family More Affordable?",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/09/upshot/family-policies-affordable-democrats.html",
+      "words": 29
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9933,
+      "title": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
+      "words": 35
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9933,
+      "title": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
+      "words": 28
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9933,
+      "title": "Columns Begin to Go Up at President Trump’s White House Ballroom",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
+      "words": 33
+    }
+  ],
+  "date": "2026-12-09",
+  "file": "2026-12-09-wednesday.epub",
+  "read_minutes": 147,
+  "sha1": "87598cdf9ee1966f1c1f4a1164a275652e900e82",
+  "size": 568547,
+  "title": "Morning Feed - Wednesday",
+  "weekday": "wednesday"
+}
