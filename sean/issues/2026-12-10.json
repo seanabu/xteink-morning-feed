@@ -1,0 +1,187 @@
+{
+  "articles": [
+    {
+      "end_bp": 500,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Hacker News — front page",
+      "start_bp": 185,
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "topic": "ai-ds",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "words": 786
+    },
+    {
+      "end_bp": 968,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — front page",
+      "start_bp": 500,
+      "title": "Qwen-SVG",
+      "topic": "ai-ds",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "words": 1018
+    },
+    {
+      "end_bp": 1191,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 968,
+      "title": "Jumbo Package: Choosing Gasparilla Bowl over Citrus has a substantial cost",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87933/alabama-football-choosing-gasparilla-bowl-over-citrus-has-a-substantial-cost",
+      "words": 632
+    },
+    {
+      "end_bp": 1947,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Latent Space",
+      "start_bp": 1191,
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/decision-models-security/",
+      "words": 1690
+    },
+    {
+      "end_bp": 5428,
+      "kind": "article",
+      "read_minutes": 33,
+      "source": "Latent Space",
+      "start_bp": 1947,
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "words": 7625
+    },
+    {
+      "end_bp": 6720,
+      "kind": "article",
+      "read_minutes": 14,
+      "source": "Noahpinion",
+      "start_bp": 5428,
+      "title": "Roundup #92: China, India, and more",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/roundup-92-china-india-and-more",
+      "words": 3150
+    },
+    {
+      "end_bp": 7231,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Strength In Numbers",
+      "start_bp": 6720,
+      "title": "Announcing the Strength In Numbers Cost of Ruling Meter",
+      "topic": "politics-data",
+      "url": "https://www.gelliottmorris.com/p/2026-12-10-announcing-the-strength-in-numbers",
+      "words": 1279
+    },
+    {
+      "end_bp": 8062,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Silver Bulletin",
+      "start_bp": 7231,
+      "title": "The B team can’t replace AOC",
+      "topic": "politics",
+      "url": "https://www.natesilver.net/p/the-b-team-cant-replace-aoc",
+      "words": 1899
+    },
+    {
+      "end_bp": 9313,
+      "kind": "article",
+      "read_minutes": 12,
+      "source": "The Dispatch",
+      "start_bp": 8062,
+      "title": "Congress Will Tackle Tariffs Next Year. The Only Question Is How.",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-markets/congress-tariff-reform-options/",
+      "words": 2873
+    },
+    {
+      "end_bp": 9599,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "The Dispatch",
+      "start_bp": 9313,
+      "title": "Why I’m Moving My Newsletter to The Dispatch",
+      "topic": "politics",
+      "url": "https://thedispatch.com/article/why-im-moving-my-newsletter-to-the-dispatch/",
+      "words": 939
+    },
+    {
+      "end_bp": 9922,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Marginal Revolution",
+      "start_bp": 9599,
+      "title": "My excellent Conversation with Kevin Roose",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-kevin-roose",
+      "words": 918
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Economy",
+      "start_bp": 9922,
+      "title": "Tools to Measure the Economy Are Getting an Upgrade",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html",
+      "words": 23
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9922,
+      "title": "ShinyHunters Hack of FBI Compromised Data of at Least 100,000, Lawmaker Says",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/fbi-hack-shinyhunters-data.html",
+      "words": 25
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9922,
+      "title": "‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
+      "words": 35
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9922,
+      "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
+      "words": 36
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9922,
+      "title": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
+      "words": 38
+    }
+  ],
+  "date": "2026-12-10",
+  "file": "2026-12-10-thursday.epub",
+  "read_minutes": 98,
+  "sha1": "d8eff87a40502baad466ec8994cf3cd04267462d",
+  "size": 597855,
+  "title": "Morning Feed - Thursday",
+  "weekday": "thursday"
+}
