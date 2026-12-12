@@ -1,0 +1,198 @@
+{
+  "articles": [
+    {
+      "end_bp": 1274,
+      "kind": "article",
+      "read_minutes": 13,
+      "source": "Derek Thompson",
+      "start_bp": 202,
+      "title": "The Regret Economy",
+      "topic": "econ-politics",
+      "url": "https://www.derekthompson.org/p/the-regret-economy",
+      "words": 2994
+    },
+    {
+      "end_bp": 1809,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Hacker News — front page",
+      "start_bp": 1274,
+      "title": "GPT-6.3 Astra",
+      "topic": "ai-ds",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "words": 1543
+    },
+    {
+      "end_bp": 2322,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Hacker News — front page",
+      "start_bp": 1809,
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "topic": "ai-ds",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "words": 1120
+    },
+    {
+      "end_bp": 2591,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 2322,
+      "title": "Alabama Basketball vs St. John’s: 3 Keys, How to Watch",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/87961/alabama-basketball-vs-st-johns-3-keys-how-to-watch",
+      "words": 831
+    },
+    {
+      "end_bp": 2862,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 2591,
+      "title": "Jumbo Package: Kalen DeBoer is back. What now?",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/87954/jumbo-package-kalen-deboer-is-back-what-now",
+      "words": 791
+    },
+    {
+      "end_bp": 6563,
+      "kind": "article",
+      "read_minutes": 34,
+      "source": "Latent Space",
+      "start_bp": 2862,
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "words": 7728
+    },
+    {
+      "end_bp": 7266,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Interconnects",
+      "start_bp": 6563,
+      "title": "Advice for new people in ML",
+      "topic": "ai",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "words": 2144
+    },
+    {
+      "end_bp": 7572,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Statistical Modeling",
+      "start_bp": 7266,
+      "title": "Why haven’t they settled the question of saltatory growth?  Here’s some research that someone should do:",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/11/why-havent-they-settled-the-question-of-saltatory-growth/",
+      "words": 960
+    },
+    {
+      "end_bp": 8703,
+      "kind": "article",
+      "read_minutes": 13,
+      "source": "The Argument",
+      "start_bp": 7572,
+      "title": "The grand unified theory of blaming women",
+      "topic": "politics",
+      "url": "https://www.theargumentmag.com/p/the-grand-unified-theory-of-blaming",
+      "words": 2883
+    },
+    {
+      "end_bp": 9442,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "The Dispatch",
+      "start_bp": 8703,
+      "title": "How Iraq Became the Iranian Regime’s Lifeline",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-national-security/iran-iraq-kataib-hezbollah-irgc-zaidi/",
+      "words": 1931
+    },
+    {
+      "end_bp": 9658,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "The Dispatch",
+      "start_bp": 9442,
+      "title": "Nvidia Lawyer Reveals the China Chip Deal",
+      "topic": "politics",
+      "url": "https://thedispatch.com/podcast/dispatch-podcast/nvidia-lawyer-reveals-the-china-chip-deal/",
+      "words": 592
+    },
+    {
+      "end_bp": 9897,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Marginal Revolution",
+      "start_bp": 9658,
+      "title": "Types of AI-driven disempowerment, good and bad",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&utm_medium=rss&utm_campaign=types-of-ai-driven-disempowerment-good-and-bad",
+      "words": 723
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9897,
+      "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+      "words": 26
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9897,
+      "title": "Democrats Embrace Generational Change — Just Not All at Once",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html",
+      "words": 30
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9897,
+      "title": "Court Orders Trump Administration to Release California Highway Funds",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-administration-california-highway-funds.html",
+      "words": 33
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9897,
+      "title": "Mississippi Passes State Legislative Redistricting Plan in Bid to Help Republicans",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
+      "words": 32
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9897,
+      "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+      "words": 24
+    }
+  ],
+  "date": "2026-12-11",
+  "file": "2026-12-11-friday.epub",
+  "read_minutes": 106,
+  "sha1": "c1227f92a92e713ac333bb68960c37718cc00fe6",
+  "size": 413406,
+  "title": "Morning Feed - Friday",
+  "weekday": "friday"
+}
