@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:morning-feed:sean:root</id>
+  <title>Morning Feed</title>
+  <updated>2026-12-12T07:44:26Z</updated>
+  <author><name>Morning Feed</name></author>
+  <link rel="self" href="https://www.seanabu.com/xteink-morning-feed/sean/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://www.seanabu.com/xteink-morning-feed/sean/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Morning Feed - Friday</title>
+    <id>urn:morning-feed:sean:2026-12-11</id>
+    <updated>2026-12-12T07:44:26Z</updated>
+    <author><name>Fri Dec 11 · 12 articles · 1h 46m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-11</dc:issued>
+    <summary type="text">The Regret Economy · GPT-6.3 Astra · Dario Amodei wants to destroy open LLMs through the TRACE Act? · Alabama Basketball vs St. John’s: 3 Keys, How to Watch · Jumbo Package: Kalen DeBoer is back. What now? · [AINews] TRACE Act tracks Open Weights Downloads · Advice for new people in ML · Why haven’t they settled the question of saltatory growth?  Here’s some research that someone should do: · The </summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-11-friday.epub" type="application/epub+zip" length="413406"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Thursday</title>
+    <id>urn:morning-feed:sean:2026-12-10</id>
+    <updated>2026-12-12T07:44:26Z</updated>
+    <author><name>Thu Dec 10 · 11 articles · 1h 38m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-10</dc:issued>
+    <summary type="text">GitHub Sponsors took a $1k fee on a $1k donation · Qwen-SVG · Jumbo Package: Choosing Gasparilla Bowl over Citrus has a substantial cost · Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double · [AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews · Roundup #92: China, India, and more · Announc</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-10-thursday.epub" type="application/epub+zip" length="597855"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Wednesday</title>
+    <id>urn:morning-feed:sean:2026-12-09</id>
+    <updated>2026-12-12T07:44:26Z</updated>
+    <author><name>Wed Dec 9 · 9 articles · 2h 27m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-09</dc:issued>
+    <summary type="text">Who Makes Your Suitcase? · Theta – A foundation model trained on neural network weights directly · The internet needs new locks. Don't let NSA pick them · dbshare.town publishes SQLite databases via AT Protocol and Bluesky · [AINews] Nano Banana 3: Editability is All You Need · Our next 365 scheduled posts · America needs safe subways · Random Thoughts Post-Season: Conference Championship Games Ta</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-09-wednesday.epub" type="application/epub+zip" length="568547"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Tuesday</title>
+    <id>urn:morning-feed:sean:2026-12-08</id>
+    <updated>2026-12-12T07:44:26Z</updated>
+    <author><name>Tue Dec 8 · 8 articles · 1h 7m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-08</dc:issued>
+    <summary type="text">Tell HN: Ten years ago I asked HN for help · Security Update Regarding HashiCorp CI Systems · How Web Time Travel Helps Post-Train Models in Forecasting · Alabama Basketball vs Houston: 3 Keys, How to Watch · Jumbo Package: Alabama Football has a no-good, very-bad day · [AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report · A Seaplane, an Influencer, and a Dream of Free Cuba · Juntos Wra</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-08-tuesday.epub" type="application/epub+zip" length="380478"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Monday</title>
+    <id>urn:morning-feed:sean:2026-12-07</id>
+    <updated>2026-12-12T07:44:26Z</updated>
+    <author><name>Mon Dec 7 · 10 articles · 55 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-07</dc:issued>
+    <summary type="text">Lawmakers Probe Data Security at ID Verification Firms · Critical Vulnerability Chain in TeamViewer Clients · Jumbo Package: Alabama has a bowl game, but do they have a coach? · Gasparilla Bowl Opening Odds: Alabama Crimson Tide vs Cincinnati Bearcats; Cover or Not? · Show HN: German Enigma Machine Walkthrough · RSI's human factors · Sacramento Kings 2027 Trade Deadline Preview · The Case for AI S</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-07-monday.epub" type="application/epub+zip" length="445362"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Sunday</title>
+    <id>urn:morning-feed:sean:2026-12-06</id>
+    <updated>2026-12-12T07:44:26Z</updated>
+    <author><name>Sun Dec 6 · 4 articles · 28 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-06</dc:issued>
+    <summary type="text">NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026 · LLM UI Smells and How to Avoid Them · The bitter lesson for agent memory · “What Makes a Great Composer?  A Data-Driven Exploration of Music History”</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-06-sunday.epub" type="application/epub+zip" length="139160"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Saturday</title>
+    <id>urn:morning-feed:sean:2026-12-05</id>
+    <updated>2026-12-12T07:44:26Z</updated>
+    <author><name>Sat Dec 5 · 7 articles · 2h 22m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-05</dc:issued>
+    <summary type="text">Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX · Google Play Integrity locks out alternative operating systems · FreeHand · [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve. · Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly · That Freakonomics prediction of “30 years of global cooling” . . . How’s that going??</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-05-saturday.epub" type="application/epub+zip" length="485077"/>
+  </entry>
+</feed>
