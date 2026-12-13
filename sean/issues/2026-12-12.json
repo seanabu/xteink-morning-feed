@@ -1,0 +1,121 @@
+{
+  "articles": [
+    {
+      "end_bp": 795,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — Show HN",
+      "start_bp": 157,
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "topic": "ai-builds",
+      "url": "https://github.com/plainprince/pwb",
+      "words": 964
+    },
+    {
+      "end_bp": 1206,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Hacker News — front page",
+      "start_bp": 795,
+      "title": "Stop the STOP CSAM Act",
+      "topic": "ai-ds",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "words": 723
+    },
+    {
+      "end_bp": 2476,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "Hacker News — front page",
+      "start_bp": 1206,
+      "title": "How Diplomats See the World",
+      "topic": "ai-ds",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "words": 2604
+    },
+    {
+      "end_bp": 9192,
+      "kind": "article",
+      "read_minutes": 39,
+      "source": "Latent Space",
+      "start_bp": 2476,
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "words": 9045
+    },
+    {
+      "end_bp": 9873,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Statistical Modeling",
+      "start_bp": 9192,
+      "title": "The time that a policy researcher got mad at me:  When to criticize, when to keep quiet, when to react to hype, etc?",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/12/when-to-criticize-when-to-keep-quiet-when-to-react-to-hype-etc/",
+      "words": 1361
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9873,
+      "title": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
+      "words": 27
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9873,
+      "title": "In Washington, D.C., F.B.I. Agents Chafe at Endless Street Patrols",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/dc-fbi-street-patrol.html",
+      "words": 31
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9873,
+      "title": "ICE Claims Authority to Investigate Its Own Shootings",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/ice-shootings-mullin.html",
+      "words": 26
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9873,
+      "title": "Sarah Huckabee Sanders Says MAGA Isn’t Dead",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/12/magazine/sarah-huckabee-sanders-interview.html",
+      "words": 17
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9873,
+      "title": "The Final Midterms: What to Know About Louisiana’s House Runoffs on Saturday.",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
+      "words": 29
+    }
+  ],
+  "date": "2026-12-12",
+  "file": "2026-12-12-saturday.epub",
+  "read_minutes": 63,
+  "sha1": "a8ceae551706b14716c35177a07ca0e5185c5389",
+  "size": 188845,
+  "title": "Morning Feed - Saturday",
+  "weekday": "saturday"
+}
