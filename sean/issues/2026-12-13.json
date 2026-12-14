@@ -1,0 +1,154 @@
+{
+  "articles": [
+    {
+      "end_bp": 3258,
+      "kind": "article",
+      "read_minutes": 23,
+      "source": "Hacker News — front page",
+      "start_bp": 195,
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "topic": "ai-ds",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "words": 5357
+    },
+    {
+      "end_bp": 3893,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Strength In Numbers",
+      "start_bp": 3258,
+      "title": "Explore a year and a half of our original polling data",
+      "topic": "politics-data",
+      "url": "https://www.gelliottmorris.com/p/2026-12-13-weekly-roundup",
+      "words": 1202
+    },
+    {
+      "end_bp": 4311,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Strength In Numbers",
+      "start_bp": 3893,
+      "title": "Strength In Numbers Poll Trends: Tracking Trump, the parties, the issues, and the national mood",
+      "topic": "politics-data",
+      "url": "https://www.gelliottmorris.com/p/poll-trends",
+      "words": 655
+    },
+    {
+      "end_bp": 4790,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 4311,
+      "title": "Tide Takes Down #7 St John’s, 90-83",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/87991/tide-takes-down-7-st-johns-90-83",
+      "words": 1239
+    },
+    {
+      "end_bp": 5246,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Hacker News — front page",
+      "start_bp": 4790,
+      "title": "First steps on a new server",
+      "topic": "ai-ds",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "words": 802
+    },
+    {
+      "end_bp": 7478,
+      "kind": "article",
+      "read_minutes": 18,
+      "source": "Hacker News — Show HN",
+      "start_bp": 5246,
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "topic": "ai-builds",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "words": 4209
+    },
+    {
+      "end_bp": 8444,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Simon Willison",
+      "start_bp": 7478,
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "topic": "ai",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "words": 1377
+    },
+    {
+      "end_bp": 9878,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "Noahpinion",
+      "start_bp": 8444,
+      "title": "What’s the purpose of banning Chinese cars?",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
+      "words": 2597
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9878,
+      "title": "White House Settles Spat Among Aides, Dismissing Alina Habba Mildon’s Graft Claims",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/alina-habba-richard-grenell.html",
+      "words": 29
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9878,
+      "title": "Johnson, Set to Leave Leadership, Suggests He Could Also Depart Congress",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/mike-johnson-congress.html",
+      "words": 26
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9878,
+      "title": "Philadelphia to Host 2028 Democratic National Convention",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+      "words": 21
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9878,
+      "title": "Trump and China at Odds Over Nuclear Arms Control Ahead of G20",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/13/us/politics/trump-xi-china-denuclearization.html",
+      "words": 33
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9878,
+      "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+      "words": 37
+    }
+  ],
+  "date": "2026-12-13",
+  "file": "2026-12-13-sunday.epub",
+  "read_minutes": 74,
+  "sha1": "dfef34a234c003d6e312e610e596144795856183",
+  "size": 485477,
+  "title": "Morning Feed - Sunday",
+  "weekday": "sunday"
+}
