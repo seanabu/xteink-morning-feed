@@ -1,0 +1,110 @@
+{
+  "articles": [
+    {
+      "end_bp": 5300,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Vanishing Gradients",
+      "start_bp": 410,
+      "title": "What happens when everyone can talk to the company?",
+      "topic": "ds-ai",
+      "url": "https://hugobowne.substack.com/p/what-happens-when-everyone-can-talk",
+      "words": 1934
+    },
+    {
+      "end_bp": 6539,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Hacker News — front page",
+      "start_bp": 5300,
+      "title": "Gemini Agent",
+      "topic": "ai-ds",
+      "url": "https://gemini.google/overview/agent/",
+      "words": 602
+    },
+    {
+      "end_bp": 7995,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Hacker News — front page",
+      "start_bp": 6539,
+      "title": "No home",
+      "topic": "ai-ds",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "words": 771
+    },
+    {
+      "end_bp": 9476,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "The Dispatch",
+      "start_bp": 7995,
+      "title": "Will Marco Rubio Run in 2028?",
+      "topic": "politics",
+      "url": "https://thedispatch.com/podcast/dispatch-podcast/will-marco-rubio-run-in-2028/",
+      "words": 806
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9476,
+      "title": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
+      "words": 29
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9476,
+      "title": "Golden Trump Statue Greets G20 Dignitaries",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
+      "words": 23
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9476,
+      "title": "José E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/nyregion/jose-e-serrano-dead.html",
+      "words": 28
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9476,
+      "title": "Congress Votes to Legalize Supersonic Flight Over U.S.",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
+      "words": 36
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9476,
+      "title": "What Is the G20?",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html",
+      "words": 36
+    }
+  ],
+  "date": "2026-12-15",
+  "file": "2026-12-15-tuesday.epub",
+  "read_minutes": 18,
+  "sha1": "cf2b477fc478ca72ad0d8cfca29b09f686e3b1f4",
+  "size": 136057,
+  "title": "Morning Feed - Tuesday",
+  "weekday": "tuesday"
+}
