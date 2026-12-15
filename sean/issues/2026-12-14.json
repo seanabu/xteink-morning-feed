@@ -1,0 +1,132 @@
+{
+  "articles": [
+    {
+      "end_bp": 1187,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Hacker News — Show HN",
+      "start_bp": 159,
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "topic": "ai-builds",
+      "url": "https://github.com/gradiated/grad",
+      "words": 1517
+    },
+    {
+      "end_bp": 1802,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Hacker News — front page",
+      "start_bp": 1187,
+      "title": "Skydive",
+      "topic": "ai-ds",
+      "url": "https://openai.com/index/meet-skydive/",
+      "words": 1473
+    },
+    {
+      "end_bp": 4140,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — front page",
+      "start_bp": 1802,
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "topic": "ai-ds",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "words": 940
+    },
+    {
+      "end_bp": 4593,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Strength In Numbers",
+      "start_bp": 4140,
+      "title": "2028 primary polls: Who’s leading the Democratic and Republican races",
+      "topic": "politics-data",
+      "url": "https://www.gelliottmorris.com/p/2028-primary-tracker",
+      "words": 862
+    },
+    {
+      "end_bp": 4892,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 4593,
+      "title": "Jumbo Package: Charlie Weis Jr. plans to run the ball",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/jumbo-package/88005/alabama-football-charlie-weis-jr-plans-to-run-the-ball",
+      "words": 683
+    },
+    {
+      "end_bp": 9875,
+      "kind": "article",
+      "read_minutes": 35,
+      "source": "Latent Space",
+      "start_bp": 4892,
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "words": 8025
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9875,
+      "title": "Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+      "words": 28
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9875,
+      "title": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
+      "words": 25
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9875,
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "words": 35
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9875,
+      "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+      "words": 31
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9875,
+      "title": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
+      "words": 34
+    }
+  ],
+  "date": "2026-12-14",
+  "file": "2026-12-14-monday.epub",
+  "read_minutes": 59,
+  "sha1": "ce598673f81edcd76d99f64d377b035d7c6dcc02",
+  "size": 338971,
+  "title": "Morning Feed - Monday",
+  "weekday": "monday"
+}
