@@ -1,0 +1,209 @@
+{
+  "articles": [
+    {
+      "end_bp": 1883,
+      "kind": "article",
+      "read_minutes": 18,
+      "source": "Hacker News — front page",
+      "start_bp": 194,
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "topic": "ai-ds",
+      "url": "https://github.com/saadkamal/opensky",
+      "words": 4041
+    },
+    {
+      "end_bp": 2118,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 1883,
+      "title": "Alabama Basketball at USF: 3 Keys, How to Watch",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/88080/alabama-basketball-at-usf-3-keys-how-to-watch",
+      "words": 894
+    },
+    {
+      "end_bp": 2356,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 2118,
+      "title": "Alabama Football 2026 vs. Cincinnati: Gasparilla Bowl Preview",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/88077/alabama-football-2026-vs-cincinnati-gasparilla-bowl-preview",
+      "words": 954
+    },
+    {
+      "end_bp": 3094,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Hacker News — front page",
+      "start_bp": 2356,
+      "title": "Gemini Titanium",
+      "topic": "ai-ds",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "words": 2031
+    },
+    {
+      "end_bp": 3767,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Hacker News — Show HN",
+      "start_bp": 3094,
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "topic": "ai-builds",
+      "url": "https://github.com/cleett/amda",
+      "words": 1189
+    },
+    {
+      "end_bp": 4119,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Hacker News — Show HN",
+      "start_bp": 3767,
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "topic": "ai-builds",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "words": 1157
+    },
+    {
+      "end_bp": 4416,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Statistical Modeling",
+      "start_bp": 4119,
+      "title": "What is a generative model?",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/15/what-is-a-generative-model/",
+      "words": 1154
+    },
+    {
+      "end_bp": 7050,
+      "kind": "article",
+      "read_minutes": 28,
+      "source": "Latent Space",
+      "start_bp": 4416,
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "words": 6397
+    },
+    {
+      "end_bp": 7397,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Statistical Modeling",
+      "start_bp": 7050,
+      "title": "Will these apparent research fraudsters apologize?  Will they return the government funds that they misallocated?  Will their employers be ok with them continuing to teach students, release purported research papers, and draw salaries?  I don’t know the answer to these questions.",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/16/will/",
+      "words": 1125
+    },
+    {
+      "end_bp": 8519,
+      "kind": "article",
+      "read_minutes": 15,
+      "source": "Noahpinion",
+      "start_bp": 7397,
+      "title": "How to Take Care of Rabbits",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
+      "words": 3426
+    },
+    {
+      "end_bp": 9082,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "The Argument",
+      "start_bp": 8519,
+      "title": "Jane Austen’s case for judging people",
+      "topic": "politics",
+      "url": "https://www.theargumentmag.com/p/jane-austens-case-for-judging-people",
+      "words": 2034
+    },
+    {
+      "end_bp": 9681,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "The Dispatch",
+      "start_bp": 9082,
+      "title": "The Houthis Are Winning by Not Losing",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-national-security/houthis-saudi-arabia-mbs-yemen-war-iran/",
+      "words": 1969
+    },
+    {
+      "end_bp": 9923,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Marginal Revolution",
+      "start_bp": 9681,
+      "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html?utm_source=rss&utm_medium=rss&utm_campaign=my-2027-ai-prediction-old-drugs-new-breakthrough-treatments",
+      "words": 695
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9923,
+      "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
+      "words": 32
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9923,
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "words": 28
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9923,
+      "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
+      "words": 22
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9923,
+      "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
+      "words": 26
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9923,
+      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+      "words": 26
+    }
+  ],
+  "date": "2026-12-16",
+  "file": "2026-12-16-wednesday.epub",
+  "read_minutes": 119,
+  "sha1": "e194df45e84d0f67ff957126e1d70483f1f9418c",
+  "size": 847577,
+  "title": "Morning Feed - Wednesday",
+  "weekday": "wednesday"
+}
