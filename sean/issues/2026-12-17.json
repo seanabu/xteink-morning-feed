@@ -1,0 +1,176 @@
+{
+  "articles": [
+    {
+      "end_bp": 486,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — front page",
+      "start_bp": 195,
+      "title": "Windscribe Is Leaving Canada",
+      "topic": "ai-ds",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "words": 862
+    },
+    {
+      "end_bp": 768,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Hacker News — front page",
+      "start_bp": 486,
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "topic": "ai-ds",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "words": 635
+    },
+    {
+      "end_bp": 1741,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Latent Space",
+      "start_bp": 768,
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "words": 1705
+    },
+    {
+      "end_bp": 2182,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 1741,
+      "title": "Alabama Takes Down USF 102-91",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-basketball/88103/alabama-takes-down-usf-102-91",
+      "words": 1461
+    },
+    {
+      "end_bp": 2717,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 2182,
+      "title": "Jumbo Package: Kalen DeBoer has eyes on 2027 headed into Gasparilla Bowl",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/88085/alabama-football-kalen-deboer-has-eyes-on-2027-headed-into-gasparilla-bowl",
+      "words": 1413
+    },
+    {
+      "end_bp": 7476,
+      "kind": "article",
+      "read_minutes": 40,
+      "source": "Latent Space",
+      "start_bp": 2717,
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "words": 9208
+    },
+    {
+      "end_bp": 8163,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Statistical Modeling",
+      "start_bp": 7476,
+      "title": "What caused the “Bamboo ceiling” problems?  I blame “belief in the law of small numbers”",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/17/what-caused-the-bamboo-ceiling-fiasco-i-blame-belief-in-the-law-of-small-numbers/",
+      "words": 1727
+    },
+    {
+      "end_bp": 8899,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Silver Bulletin",
+      "start_bp": 8163,
+      "title": "My 10 most shocking political moments of 2026",
+      "topic": "politics",
+      "url": "https://www.natesilver.net/p/my-10-most-shocking-political-moments",
+      "words": 1428
+    },
+    {
+      "end_bp": 9501,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Marginal Revolution",
+      "start_bp": 8899,
+      "title": "Astra on US Institutions Most In Need of Reform",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform",
+      "words": 1080
+    },
+    {
+      "end_bp": 9899,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Marginal Revolution",
+      "start_bp": 9501,
+      "title": "My excellent Conversation with Walter Isaacson",
+      "topic": "economics",
+      "url": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson",
+      "words": 1130
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9899,
+      "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
+      "words": 34
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Upshot",
+      "start_bp": 9899,
+      "title": "The Democrats’ Midterm Wave Was Even Bigger Than It Appeared",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html",
+      "words": 29
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9899,
+      "title": "Congress Sends Bill Banning Chinese Cars to Trump",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+      "words": 28
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9899,
+      "title": "Kamala Harris Calls for $25 Minimum Wage as She Weighs 2028 Run",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/kamala-harris-minimum-wage-2028.html",
+      "words": 22
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9899,
+      "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+      "words": 22
+    }
+  ],
+  "date": "2026-12-17",
+  "file": "2026-12-17-thursday.epub",
+  "read_minutes": 90,
+  "sha1": "ad3437f177854d879e878bcb8d36d8877621c85f",
+  "size": 321762,
+  "title": "Morning Feed - Thursday",
+  "weekday": "thursday"
+}
