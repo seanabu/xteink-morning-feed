@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:morning-feed:sean:root</id>
+  <title>Morning Feed</title>
+  <updated>2026-12-18T19:49:09Z</updated>
+  <author><name>Morning Feed</name></author>
+  <link rel="self" href="https://www.seanabu.com/xteink-morning-feed/sean/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://www.seanabu.com/xteink-morning-feed/sean/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Morning Feed - Friday</title>
+    <id>urn:morning-feed:sean:2026-12-18</id>
+    <updated>2026-12-18T19:49:09Z</updated>
+    <author><name>Fri Dec 18 · 8 articles · 1h 39m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-18</dc:issued>
+    <summary type="text">Mistral 5 Nano and Flash · Open-source ~30 MB Go alternative to OpenAI Skydive · Jumbo Package: Gasparilla Bowl previews and predictions · [AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads · Pomona College, a once-great academic institution, has been taken over by zombies.  No, I’m not kidding. · A guide to COOPER and SBPM · Bootleggers, Baptists, and</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-18-friday.epub" type="application/epub+zip" length="468007"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Thursday</title>
+    <id>urn:morning-feed:sean:2026-12-17</id>
+    <updated>2026-12-18T19:49:09Z</updated>
+    <author><name>Thu Dec 17 · 10 articles · 1h 30m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-17</dc:issued>
+    <summary type="text">Windscribe Is Leaving Canada · Linux privilege escalation on every kernel from v4.20 · Top 5 AI Software Development Trends of 2026 · Alabama Takes Down USF 102-91 · Jumbo Package: Kalen DeBoer has eyes on 2027 headed into Gasparilla Bowl · [AINews] Gemini Titanium: frontier blue/red team cybersecurity · What caused the “Bamboo ceiling” problems?  I blame “belief in the law of small numbers” · My </summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-17-thursday.epub" type="application/epub+zip" length="321762"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Wednesday</title>
+    <id>urn:morning-feed:sean:2026-12-16</id>
+    <updated>2026-12-18T19:49:09Z</updated>
+    <author><name>Wed Dec 16 · 13 articles · 1h 59m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-16</dc:issued>
+    <summary type="text">Opensky – Open-source alternative to OpenAI Skydive · Alabama Basketball at USF: 3 Keys, How to Watch · Alabama Football 2026 vs. Cincinnati: Gasparilla Bowl Preview · Gemini Titanium · Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust) · Show HN: Dedalus Machines – Putting the E back in EC2 · What is a generative model? · [AINews] GPT-6.3 Unshreds Paper and Shreds Minds</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-16-wednesday.epub" type="application/epub+zip" length="847577"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Tuesday</title>
+    <id>urn:morning-feed:sean:2026-12-15</id>
+    <updated>2026-12-18T19:49:09Z</updated>
+    <author><name>Tue Dec 15 · 4 articles · 18 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-15</dc:issued>
+    <summary type="text">What happens when everyone can talk to the company? · Gemini Agent · No home · Will Marco Rubio Run in 2028?</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-15-tuesday.epub" type="application/epub+zip" length="136057"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Monday</title>
+    <id>urn:morning-feed:sean:2026-12-14</id>
+    <updated>2026-12-18T19:49:09Z</updated>
+    <author><name>Mon Dec 14 · 6 articles · 59 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-14</dc:issued>
+    <summary type="text">Show HN: Grad – open-source post-training stack for developers · Skydive · DeepSeek-v4.1-Flash-1214 · 2028 primary polls: Who’s leading the Democratic and Republican races · Jumbo Package: Charlie Weis Jr. plans to run the ball · [AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-14-monday.epub" type="application/epub+zip" length="338971"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Sunday</title>
+    <id>urn:morning-feed:sean:2026-12-13</id>
+    <updated>2026-12-18T19:49:09Z</updated>
+    <author><name>Sun Dec 13 · 8 articles · 1h 14m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-13</dc:issued>
+    <summary type="text">AI is writing the equivalent of the public internet every 15 days · Explore a year and a half of our original polling data · Strength In Numbers Poll Trends: Tracking Trump, the parties, the issues, and the national mood · Tide Takes Down #7 St John’s, 90-83 · First steps on a new server · Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus · GPT-6.3 Astra is a beast at vi</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-13-sunday.epub" type="application/epub+zip" length="485477"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Saturday</title>
+    <id>urn:morning-feed:sean:2026-12-12</id>
+    <updated>2026-12-18T19:49:09Z</updated>
+    <author><name>Sat Dec 12 · 5 articles · 1h 3m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-12</dc:issued>
+    <summary type="text">Show HN: Building a peer to peer "internet" · Stop the STOP CSAM Act · How Diplomats See the World · [AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode · The time that a policy researcher got mad at me:  When to criticize, when to keep quiet, when to react to hype, etc?</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-12-saturday.epub" type="application/epub+zip" length="188845"/>
+  </entry>
+</feed>
