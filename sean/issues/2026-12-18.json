@@ -1,0 +1,154 @@
+{
+  "articles": [
+    {
+      "end_bp": 874,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Hacker News — front page",
+      "start_bp": 158,
+      "title": "Mistral 5 Nano and Flash",
+      "topic": "ai-ds",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "words": 2007
+    },
+    {
+      "end_bp": 1699,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Hacker News — front page",
+      "start_bp": 874,
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "topic": "ai-ds",
+      "url": "https://github.com/web-casa/divemakeup",
+      "words": 1543
+    },
+    {
+      "end_bp": 2084,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 1699,
+      "title": "Jumbo Package: Gasparilla Bowl previews and predictions",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/jumbo-package/88140/alabama-football-gasparilla-bowl-previews-and-predictions",
+      "words": 1146
+    },
+    {
+      "end_bp": 5916,
+      "kind": "article",
+      "read_minutes": 36,
+      "source": "Latent Space",
+      "start_bp": 2084,
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "words": 8198
+    },
+    {
+      "end_bp": 6388,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Statistical Modeling",
+      "start_bp": 5916,
+      "title": "Pomona College, a once-great academic institution, has been taken over by zombies.  No, I’m not kidding.",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/18/pomona-college-a-once-great-academic-institution-has-been-taken-over-by-zombies-no-im-not-kidding/",
+      "words": 1039
+    },
+    {
+      "end_bp": 7764,
+      "kind": "article",
+      "read_minutes": 16,
+      "source": "Silver Bulletin",
+      "start_bp": 6388,
+      "title": "A guide to COOPER and SBPM",
+      "topic": "politics",
+      "url": "https://www.natesilver.net/p/a-guide-to-cooper-and-sbpm",
+      "words": 3788
+    },
+    {
+      "end_bp": 9633,
+      "kind": "article",
+      "read_minutes": 17,
+      "source": "The Dispatch",
+      "start_bp": 7764,
+      "title": "Bootleggers, Baptists, and Chilean Salmon",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-markets/bootleggers-baptists-and-chilean-salmon/",
+      "words": 3936
+    },
+    {
+      "end_bp": 9912,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 9633,
+      "title": "Jumbo Package: Who will cement a 2027 job in the Gasparilla Bowl?",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/jumbo-package/88129/alabama-football-who-will-cement-a-2027-job-in-the-gasparilla-bowl",
+      "words": 817
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Upshot",
+      "start_bp": 9912,
+      "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
+      "words": 23
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9912,
+      "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+      "words": 27
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9912,
+      "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
+      "words": 22
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9912,
+      "title": "Jim McDermott, Unbending Progressive of the House, Has Died",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/jim-mcdermott-dead.html",
+      "words": 26
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9912,
+      "title": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
+      "words": 25
+    }
+  ],
+  "date": "2026-12-18",
+  "file": "2026-12-18-friday.epub",
+  "read_minutes": 99,
+  "sha1": "f01318cf2599825e75aa0f77f5b4f87788342ce2",
+  "size": 468007,
+  "title": "Morning Feed - Friday",
+  "weekday": "friday"
+}
