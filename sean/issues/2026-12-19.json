@@ -1,0 +1,176 @@
+{
+  "articles": [
+    {
+      "end_bp": 707,
+      "kind": "article",
+      "read_minutes": 4,
+      "source": "Hacker News — Show HN",
+      "start_bp": 158,
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "topic": "ai-builds",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "words": 823
+    },
+    {
+      "end_bp": 1372,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Hacker News — front page",
+      "start_bp": 707,
+      "title": "Gemini Helium",
+      "topic": "ai-ds",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "words": 1823
+    },
+    {
+      "end_bp": 1972,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Hacker News — front page",
+      "start_bp": 1372,
+      "title": "Anthropic's Rattle Language",
+      "topic": "ai-ds",
+      "url": "https://github.com/anthropics/rattle",
+      "words": 1630
+    },
+    {
+      "end_bp": 2426,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Latent Space",
+      "start_bp": 1972,
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "words": 1117
+    },
+    {
+      "end_bp": 4779,
+      "kind": "article",
+      "read_minutes": 26,
+      "source": "Ahead of AI",
+      "start_bp": 2426,
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "topic": "ai-ml",
+      "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+      "words": 6087
+    },
+    {
+      "end_bp": 4994,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 4779,
+      "title": "Initial Impressions from the Gasparilla Bowl",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/88154/alabama-football-initial-impressions-from-the-gasparilla-bowl",
+      "words": 795
+    },
+    {
+      "end_bp": 5157,
+      "kind": "article",
+      "read_minutes": 3,
+      "source": "Roll 'Bama Roll",
+      "start_bp": 4994,
+      "title": "Victory/Evening Shift Open Thread",
+      "topic": "cfb",
+      "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/88151/victory-evening-shift-open-thread",
+      "words": 617
+    },
+    {
+      "end_bp": 8529,
+      "kind": "article",
+      "read_minutes": 36,
+      "source": "Latent Space",
+      "start_bp": 5157,
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "words": 8167
+    },
+    {
+      "end_bp": 9214,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Noahpinion",
+      "start_bp": 8529,
+      "title": "The internet failed as a social technology",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology",
+      "words": 2042
+    },
+    {
+      "end_bp": 9922,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "The Dispatch",
+      "start_bp": 9214,
+      "title": "Let’s Not Give Turkey Our Most Advanced Fighter Jets",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-national-security/turkey-erdogan-g20-f35-fighter-jets-nato/",
+      "words": 2043
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9922,
+      "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
+      "words": 30
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9922,
+      "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+      "words": 29
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9922,
+      "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+      "words": 25
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9922,
+      "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+      "words": 36
+    },
+    {
+      "end_bp": 10000,
+      "kind": "headline",
+      "read_minutes": 1,
+      "source": "NYT — Politics",
+      "start_bp": 9922,
+      "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+      "topic": "news",
+      "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+      "words": 18
+    }
+  ],
+  "date": "2026-12-19",
+  "file": "2026-12-19-saturday.epub",
+  "read_minutes": 110,
+  "sha1": "ac87113d7320a4f2b8fe860fd9f86a1ad32849f2",
+  "size": 814015,
+  "title": "Morning Feed - Saturday",
+  "weekday": "saturday"
+}
