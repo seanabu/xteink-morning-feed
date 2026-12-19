@@ -48,8 +48,15 @@ def dedupe(items: Iterable[Item], state: Optional[State], threshold: float) -> l
     return kept
 
 
-def in_window(items: Iterable[Item], since: datetime) -> list[Item]:
-    return [i for i in items if i.published is None or i.published >= since]
+def in_window(items: Iterable[Item], since: datetime, now: Optional[datetime] = None) -> list[Item]:
+    """Items newer than `since`, or than the source's own lookback_hours if that reaches further."""
+    now = now or datetime.now(timezone.utc)
+
+    def cutoff(i: Item) -> datetime:
+        lb = i.source.lookback_hours
+        return min(since, now - timedelta(hours=lb)) if lb else since
+
+    return [i for i in items if i.published is None or i.published >= cutoff(i)]
 
 
 def fetch_since(last_run: Optional[datetime], now: datetime, window_hours: int) -> datetime:
@@ -80,6 +87,8 @@ def score_item(item: Item, profile: Profile, learned: Optional[dict] = None) -> 
     topic_weight = topic.weight if topic else 1.0
     hits = _keyword_hits(text, topic.keywords) if topic else 0
     s = item.source.weight * topic_weight * (1 + 0.25 * min(hits, 3))
+    if topic and topic.avoid:
+        s *= 0.5 ** min(_keyword_hits(text, topic.avoid), 3)
     s *= learned.get("sources", {}).get(item.source.name, 1.0)
     s *= learned.get("topics", {}).get(item.source.topic, 1.0)
     if item.points:

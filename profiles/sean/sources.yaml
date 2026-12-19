@@ -51,8 +51,25 @@
   verify: true
   notes: Found at zachlowe.substack.com; free posts only
 
+- name: Ennui by Damon Young
+  url: https://damonyoung.substack.com/feed
+  tier: always
+  topic: culture
+  paywall: substack
+  min_words: 200
+  min_read_minutes: 1
+  notes: VSB co-founder; short, funny posts, all free
+
+- name: One Useful Thing
+  url: https://www.oneusefulthing.org/feed
+  tier: always
+  topic: ai-society
+  paywall: substack
+  notes: Ethan Mollick; how people actually use AI and what it changes
+
 # ---------- Filtered pool ----------
 - name: Hacker News — Show HN
+  enabled: false   # mostly technical builds; Dec 2026 feedback
   url: https://hnrss.org/show?points=100
   fallback_urls: [https://news.ycombinator.com/showrss]   # official feed, no vote counts
   tier: filtered
@@ -67,8 +84,11 @@
   tier: filtered
   topic: ai-ds
   extract: page
-  points_min: 150
+  points_min: 200
+  weight: 0.7
+  min_read_minutes: 6
   max_words: 15000
+  notes: Only longer, well-upvoted pieces; release and security news is filtered out
 
 - name: Simon Willison
   url: https://simonwillison.net/atom/everything/
@@ -82,26 +102,24 @@
   tier: filtered
   topic: ai-engineering
   paywall: substack
+  weight: 0.6
+  skip_if_title_matches: ["(?i)^\\[AINews\\]"]
   verify: true
+  notes: Skip the daily AINews roundup (model-release news)
 
 - name: Interconnects
   url: https://www.interconnects.ai/feed
   tier: filtered
-  topic: ai
+  topic: ai-ml
+  weight: 0.6
   paywall: substack
   verify: true
 
 - name: Ahead of AI
+  enabled: false   # model internals; Dec 2026 feedback
   url: https://magazine.sebastianraschka.com/feed
   tier: filtered
   topic: ai-ml
-  paywall: substack
-  verify: true
-
-- name: One Useful Thing
-  url: https://www.oneusefulthing.org/feed
-  tier: filtered
-  topic: ai
   paywall: substack
   verify: true
 
@@ -130,6 +148,122 @@
   topic: ml-ds
   verify: true
 
+# ---------- AI: what it means and how people use it ----------
+- name: Understanding AI
+  url: https://www.understandingai.org/feed
+  tier: filtered
+  topic: ai-society
+  paywall: substack
+  notes: Timothy B. Lee; explains AI news without the math
+
+- name: AI as Normal Technology
+  url: https://www.normaltech.ai/feed
+  tier: filtered
+  topic: ai-society
+  paywall: substack
+  notes: Narayanan and Kapoor; skeptical takes on AI's real-world impact
+
+- name: Hyperdimensional
+  url: https://www.hyperdimensional.co/feed
+  tier: filtered
+  topic: ai-society
+  paywall: substack
+  notes: Dean Ball; AI policy and institutions
+
+- name: Rising Tide
+  url: https://helentoner.substack.com/feed
+  tier: filtered
+  topic: ai-society
+  paywall: substack
+  notes: Helen Toner; AI policy and where it's heading
+
+- name: The Algorithmic Bridge
+  url: https://www.thealgorithmicbridge.com/feed
+  tier: filtered
+  topic: ai-society
+  weight: 0.8
+  paywall: substack
+
+# ---------- Essays and culture ----------
+- name: ContrabandCamp
+  url: https://www.contrabandcamp.com/feed
+  tier: filtered
+  topic: culture
+  paywall: substack
+  notes: Michael Harriot (ex-The Root); race, politics, satire
+
+- name: Clint Smith
+  url: https://clintsmith.substack.com/feed
+  tier: filtered
+  topic: culture
+  paywall: substack
+  popularity: substack
+  popular_factor: 1.5
+  lookback_hours: 168
+  notes: Posts daily; only the ones readers liked well above his usual
+
+- name: Experimental History
+  url: https://www.experimental-history.com/feed
+  tier: filtered
+  topic: essays
+  weight: 1.2
+  paywall: substack
+  notes: Adam Mastroianni; long, funny essays on science and life
+
+- name: The Substack Post
+  url: https://post.substack.com/feed
+  tier: filtered
+  topic: essays
+  paywall: substack
+  notes: Substack's own picks; long features and interviews
+
+- name: After Babel
+  url: https://www.afterbabel.com/feed
+  tier: filtered
+  topic: essays
+  paywall: substack
+  notes: Jonathan Haidt and co.; tech, kids and society
+
+# Popular on Substack: big essay publications, only posts that took off
+# (likes at least popular_factor x the publication's usual, over the last 7 days).
+- name: The Honest Broker
+  url: https://www.honest-broker.com/feed
+  tier: filtered
+  topic: essays
+  paywall: substack
+  popularity: substack
+  popular_factor: 1.5
+  lookback_hours: 168
+
+- name: Astral Codex Ten
+  url: https://www.astralcodexten.com/feed
+  tier: filtered
+  topic: essays
+  paywall: substack
+  popularity: substack
+  popular_factor: 1.5
+  lookback_hours: 168
+  skip_if_title_matches: ["(?i)open thread", "(?i)^links for", "(?i)^highlights from", "(?i)^model city monday"]
+
+- name: Freddie deBoer
+  url: https://freddiedeboer.substack.com/feed
+  tier: filtered
+  topic: essays
+  paywall: substack
+  popularity: substack
+  popular_factor: 1.5
+  lookback_hours: 168
+
+- name: Persuasion
+  url: https://www.persuasion.community/feed
+  tier: filtered
+  topic: essays
+  paywall: substack
+  popularity: substack
+  popular_factor: 1.5
+  lookback_hours: 168
+
+# ---------- Economics ----------
 - name: Noahpinion
   url: https://www.noahpinion.blog/feed
   tier: filtered
@@ -163,6 +297,7 @@
   tier: filtered
   topic: politics-data
   paywall: substack
+  skip_if_title_matches: ["(?i)^announcing", "(?i)poll trends", "(?i)explore .* polling data"]
   notes: Some posts paid
 
 - name: Silver Bulletin
@@ -184,8 +319,9 @@
   tier: filtered
   topic: politics
   extract: page
+  min_read_minutes: 7
   verify: true
-  notes: Balance (center-right)
+  notes: Balance (center-right); long pieces only, skips the news briefs
 
 - name: The Ringer — NBA
   tier: filtered
@@ -233,6 +369,7 @@
   paywall: substack
 
 - name: Roll 'Bama Roll
+  enabled: false   # game previews and news roundups; Dec 2026 feedback
   url: https://www.rollbamaroll.com/rss/index.xml
   tier: filtered
   topic: cfb

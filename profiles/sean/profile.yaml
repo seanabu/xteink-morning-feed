@@ -4,7 +4,7 @@ catalog_title: Morning Feed
 daily_target: 14
 topic_cap: 5
 retention_days: 7
-min_read_minutes: 3
+min_read_minutes: 5        # long reads; per-source overrides in sources.yaml
 fetch_window_hours: 36
 max_images: 4
 ranking: keywords        # or: llm

@@ -89,8 +89,13 @@ The code holds no sources, topics or keywords. Each reader is a folder under `pr
   inbox label, learning strength, …)
 - `sources.yaml`: feeds, each with `tier` (`always` | `filtered`), `topic`, `weight` and
   per-source options: `paywall`, `extract` (`feed` | `page` | `summary`), `min_words`,
-  `max_words`, `skip_if_title_matches`, `points_min`, `verify`, `enabled`, `notes`
-- `interests.yaml`: keywords per topic and a blocklist
+  `max_words`, `min_read_minutes`, `skip_if_title_matches`, `points_min`, `verify`,
+  `enabled`, `notes`, and for Substack publications `popularity: substack` (likes and
+  restacks per post become its points), `popular_factor` (keep only posts with that many
+  times the publication's usual likes) and `lookback_hours` (look further back than the
+  daily window, so popular posts have time to build up likes)
+- `interests.yaml`: per topic, `keywords` (boost), `avoid` (each hit halves the score) and
+  `weight`; a title blocklist
 
 Unknown keys are a validation error. To add a reader, copy `profiles/_template/` to
 `profiles/<name>/`, edit the three files, and run `--check`. The daily job builds every

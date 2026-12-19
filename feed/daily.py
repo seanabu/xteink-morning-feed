@@ -34,6 +34,8 @@ SAVED_TOPIC = "saved"
 
 
 def _try_extract(item: Item, profile: Profile, min_minutes: float) -> Optional[Article]:
+    if item.source.min_read_minutes is not None:
+        min_minutes = item.source.min_read_minutes
     try:
         return extract(item, max_images=profile.settings.max_images, min_read_minutes=min_minutes)
     except SkipArticle as e:
@@ -162,7 +164,7 @@ def build_daily(profile: Profile, out_dir: Path, state_dir: Path, now: Optional[
             if not r.ok:
                 log.warning("feed  %s: %s", r.source.name, r.error)
         since = fetch_since(state.last_run(), now, s.fetch_window_hours)
-        items = in_window([i for r in results for i in r.items], since)
+        items = in_window([i for r in results for i in r.items], since, now)
         items = dedupe(items, state, s.title_similarity)
         candidates = rank(items, profile, learned)
         log.info("%d new items since %s", len(candidates), since.isoformat(timespec="minutes"))

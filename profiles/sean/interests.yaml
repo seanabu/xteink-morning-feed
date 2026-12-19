@@ -7,19 +7,24 @@ topics:
     keywords: [SP+, scheme, offense, defense, efficiency, EPA, success rate, Alabama]
   ai:
     label: AI
-    keywords: [LLM, agents, evals, open-source, open weights, inference, fine-tuning, Claude]
+    keywords: [how I use, workflow, Claude Code, coding agents, agents, work, jobs, society, policy, productivity, adoption, education, future]
+    avoid: [benchmark, benchmarks, kernel, kernels, CUDA, GPU, GPUs, transformer, transformers, quantization, fine-tuning, fine-tune, tok/s, tokens per second, architecture, post-training, RLHF, reinforcement learning, arXiv, paper, weights, open-weight, parameters, MoE, embeddings, inference, training run, vulnerability, CVE, exploit, release notes, now available, launches, announces]
   ai-builds:
     label: AI builds
-    keywords: [Show HN, open-source, built, tool, LLM, local-first]
+    keywords: [Show HN, built, tool, workflow, how I use]
+    avoid: [benchmark, benchmarks, kernel, kernels, CUDA, GPU, GPUs, transformer, transformers, quantization, fine-tuning, fine-tune, tok/s, tokens per second, architecture, post-training, RLHF, reinforcement learning, arXiv, paper, weights, open-weight, parameters, MoE, embeddings, inference, training run, vulnerability, CVE, exploit, release notes, now available, launches, announces]
   ai-ds:
     label: AI / DS
-    keywords: [LLM, machine learning, data, statistics, model, open-source]
+    keywords: [AI, jobs, work, society, economy, policy, regulation, education, essay, internet, culture, history, data, statistics]
+    avoid: [benchmark, benchmarks, kernel, kernels, CUDA, GPU, GPUs, transformer, transformers, quantization, fine-tuning, fine-tune, tok/s, tokens per second, architecture, post-training, RLHF, reinforcement learning, arXiv, paper, weights, open-weight, parameters, MoE, embeddings, inference, training run, vulnerability, CVE, exploit, release notes, now available, launches, announces]
   ai-engineering:
     label: AI engineering
-    keywords: [agents, evals, RAG, inference, LLM]
+    keywords: [agents, AI engineers, workflow, companies, adoption, how teams use]
+    avoid: [benchmark, benchmarks, kernel, kernels, CUDA, GPU, GPUs, transformer, transformers, quantization, fine-tuning, fine-tune, tok/s, tokens per second, architecture, post-training, RLHF, reinforcement learning, arXiv, paper, weights, open-weight, parameters, MoE, embeddings, inference, training run, vulnerability, CVE, exploit, release notes, now available, launches, announces]
   ai-ml:
     label: AI / ML
-    keywords: [training, transformer, reasoning, LLM, paper]
+    keywords: [policy, open models, industry, future, careers]
+    avoid: [benchmark, benchmarks, kernel, kernels, CUDA, GPU, GPUs, transformer, transformers, quantization, fine-tuning, fine-tune, tok/s, tokens per second, architecture, post-training, RLHF, reinforcement learning, arXiv, paper, weights, open-weight, parameters, MoE, embeddings, inference, training run, vulnerability, CVE, exploit, release notes, now available, launches, announces]
   statistics:
     label: Statistics
     keywords: [causal inference, Bayesian, regression, A/B test, multilevel]
@@ -51,11 +56,32 @@ topics:
     label: DS / AI
   ai-society:
     label: AI and society
+    keywords: [work, jobs, labor, economy, policy, regulation, education, society, how people use, adoption, institutions, future]
+    avoid: [benchmark, benchmarks, kernel, CUDA, GPU, transformer, quantization, fine-tuning, tok/s, arXiv, RLHF]
+    weight: 1.2
+  culture:
+    label: Culture
+    weight: 1.1
+  essays:
+    label: Essays
+    keywords: [essay, culture, society, history, meaning, attention, internet, writing, books]
+    weight: 1.1
   markets:
     label: Markets
   business:
     label: Business
 blocklist:
+  # News formats rather than reads (Dec 2026 feedback)
+  - how to watch
+  - open thread
+  - game thread
+  - opening odds
+  - jumbo package
+  - assorted links
+  - live updates
+  - injury report
+  - power rankings
+  - recap
   - trade rumors
   - beef
   - fires back

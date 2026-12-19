@@ -102,3 +102,35 @@ def test_record_save_extracts_url_from_shared_text(tmp_path):
                  "--url", "Check this out https://a.test/post?x=1."])
     (f,) = (tmp_path / "p/events/save").glob("*.json")
     assert json.loads(f.read_text())["url"] == "https://a.test/post?x=1"
+
+
+def test_avoid_words_push_a_topic_down():
+    p = load_profile(FIXTURE_PROFILE)
+    topic = p.interests.topics["topic-b"]
+    p.interests.topics["topic-b"] = topic.model_copy(update={"avoid": ["benchmark"]})
+    plain = _item(p, 1, "What it means for work", "https://b.test/1")
+    technical = _item(p, 1, "A new benchmark result", "https://b.test/2")
+    from feed.rank import score_item
+    assert score_item(technical, p).score == score_item(plain, p).score / 2
+
+
+def test_lookback_hours_reaches_past_the_window():
+    from feed.rank import in_window
+    p = load_profile(FIXTURE_PROFILE)
+    src = p.sources[1].model_copy(update={"lookback_hours": 120})
+    old_normal = _item(p, 1, "Old", "https://b.test/1", hours_old=72)
+    old_popular = Item(source=src, title="Old but popular", url="https://b.test/2",
+                       published=NOW - timedelta(hours=72))
+    kept = in_window([old_normal, old_popular], NOW - timedelta(hours=36), NOW)
+    assert [i.title for i in kept] == ["Old but popular"]
+
+
+def test_substack_popularity_keeps_standouts(monkeypatch):
+    from feed import fetch
+    p = load_profile(FIXTURE_PROFILE)
+    src = p.sources[1].model_copy(update={"popularity": "substack", "popular_factor": 1.5})
+    items = [Item(source=src, title=t, url=f"https://pub.test/p/{t}", published=NOW) for t in ("hit", "usual", "unknown")]
+    monkeypatch.setattr(fetch, "substack_likes",
+                        lambda url: ({"pub.test/p/hit": 400, "pub.test/p/usual": 120}, [100] * 10))
+    kept = fetch.apply_substack_popularity(src, items, "https://pub.test/feed")
+    assert [(i.title, i.points) for i in kept] == [("hit", 400)]

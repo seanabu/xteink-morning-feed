@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import logging
 import re
+import statistics
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from urllib.parse import urlsplit
 from typing import Optional
 
 import feedparser
@@ -101,6 +103,8 @@ def fetch_source(source: Source) -> FeedResult:
         result.final_url = resp.url
         result.feed_title = parsed.feed.get("title")
         result.items = parse_entries(source, parsed)
+        if source.popularity == "substack" and result.items:
+            result.items = apply_substack_popularity(source, result.items, resp.url)
         if url != source.url:
             log.info("%s: used fallback %s", source.name, url)
         if not result.items:
@@ -108,3 +112,54 @@ def fetch_source(source: Source) -> FeedResult:
         return result
     result.error = "fetch failed: " + " | ".join(errors)
     return result
+
+
+def _post_key(url: str) -> str:
+    parts = urlsplit(url)
+    return parts.netloc.lower().removeprefix("www.") + parts.path.rstrip("/")
+
+
+def substack_likes(feed_url: str) -> tuple[dict[str, int], list[int]]:
+    """Likes (reactions + restacks) per post URL from a Substack publication's
+    archive, plus a baseline: likes of posts old enough to have settled."""
+    parts = urlsplit(feed_url)
+    resp = http.get(f"{parts.scheme}://{parts.netloc}/api/v1/archive?sort=new&limit=25",
+                    headers={**http.HEADERS, "Accept": "application/json"})
+    data = resp.json()
+    posts = data.get("posts", data) if isinstance(data, dict) else data
+    likes, settled = {}, []
+    cutoff = datetime.now(timezone.utc) - timedelta(days=3)
+    for p in posts:
+        n = int(p.get("reaction_count") or 0) + int(p.get("restacks") or 0)
+        if p.get("canonical_url"):
+            likes[_post_key(p["canonical_url"])] = n
+        try:
+            when = datetime.fromisoformat(p["post_date"].replace("Z", "+00:00"))
+        except (KeyError, ValueError, AttributeError):
+            continue
+        if when < cutoff and p.get("type", "newsletter") == "newsletter":
+            settled.append(n)
+    return likes, settled
+
+
+def apply_substack_popularity(source: Source, items: list[Item], feed_url: str) -> list[Item]:
+    """Set item.points to the post's likes; with popular_factor, keep only posts
+    well above the publication's usual (median) likes. Fails open on errors."""
+    try:
+        likes, settled = substack_likes(feed_url)
+    except Exception as e:  # noqa: BLE001 - the feed still works without likes
+        log.warning("%s: no like counts (%s)", source.name, e)
+        return [] if source.popular_factor else items
+    for item in items:
+        item.points = likes.get(_post_key(item.url))
+    if not source.popular_factor:
+        return items
+    usual = statistics.median(settled) if len(settled) >= 5 else None
+    if usual is None:
+        log.warning("%s: too few posts to judge popularity", source.name)
+        return []
+    bar = max(1, source.popular_factor * usual)
+    kept = [i for i in items if i.points is not None and i.points >= bar]
+    log.info("%s: %d of %d posts popular (>= %d likes, usual %d)",
+             source.name, len(kept), len(items), bar, usual)
+    return kept

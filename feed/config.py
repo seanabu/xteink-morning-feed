@@ -75,6 +75,14 @@ class Source(_Strict):
     max_words: Optional[int] = Field(None, ge=1)
     skip_if_title_matches: list[str] = Field(default_factory=list)
     points_min: Optional[int] = None
+    # Overrides the profile's min_read_minutes (e.g. a writer of short posts).
+    min_read_minutes: Optional[float] = Field(None, ge=0)
+    # Look further back than fetch_window_hours (popular posts need time to build up likes).
+    lookback_hours: Optional[int] = Field(None, ge=1)
+    # substack: read likes and restacks per post from the publication's archive.
+    popularity: Literal["substack", "none"] = "none"
+    # Keep only posts with at least this many times the publication's usual likes.
+    popular_factor: Optional[float] = Field(None, gt=0)
 
     @field_validator("skip_if_title_matches")
     @classmethod
@@ -90,12 +98,16 @@ class Source(_Strict):
     def _url_or_verify(self) -> "Source":
         if self.enabled and not self.url and not self.verify:
             raise ValueError("url is required unless verify: true or enabled: false")
+        if self.popular_factor and self.popularity == "none":
+            raise ValueError("popular_factor needs popularity: substack")
         return self
 
 
 class TopicInterest(_Strict):
     label: Optional[str] = None  # how the topic is shown on the device, e.g. "NBA"
     keywords: list[str] = Field(default_factory=list)
+    # Words that mark a piece as the wrong kind for this topic; each hit halves the score.
+    avoid: list[str] = Field(default_factory=list)
     weight: float = 1.0
 
 
