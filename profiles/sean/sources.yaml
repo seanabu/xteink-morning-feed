@@ -29,6 +29,8 @@
   tier: always
   topic: ai-society
   paywall: substack
+  min_read_minutes: 1
+  notes: Short posts welcome
 
 - name: Moontower
   url: https://moontower.substack.com/feed
@@ -378,6 +380,7 @@
   notes: Fan blog; filter to analysis
 
 - name: NYT — Upshot
+  enabled: false   # reads NYT directly; Dec 2026
   url: https://rss.nytimes.com/services/xml/rss/nyt/Upshot.xml
   tier: filtered
   topic: news
@@ -385,12 +388,14 @@
   notes: Headlines-only per nyt_mode
 
 - name: NYT — Politics
+  enabled: false   # reads NYT directly; Dec 2026
   url: https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml
   tier: filtered
   topic: news
   extract: summary
 
 - name: NYT — Economy
+  enabled: false   # reads NYT directly; Dec 2026
   url: https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml
   tier: filtered
   topic: news

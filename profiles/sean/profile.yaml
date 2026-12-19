@@ -8,4 +8,4 @@ min_read_minutes: 5        # long reads; per-source overrides in sources.yaml
 fetch_window_hours: 36
 max_images: 4
 ranking: keywords        # or: llm
-nyt_mode: headlines      # or: off, full_text
+nyt_mode: "off"           # reads NYT directly
