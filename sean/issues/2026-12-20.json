@@ -1,0 +1,66 @@
+{
+  "articles": [
+    {
+      "end_bp": 2469,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "Statistical Modeling",
+      "start_bp": 216,
+      "title": "Who is Blacklight Science?  And the complicated links between political ideology and science reform",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/20/who-is-blacklight-science-and-the-complicated-links-between-political-ideology-and-science-reform/",
+      "words": 2468
+    },
+    {
+      "end_bp": 4457,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Strength In Numbers",
+      "start_bp": 2469,
+      "title": "Thank you for powering Strength In Numbers in 2026!",
+      "topic": "politics-data",
+      "url": "https://www.gelliottmorris.com/p/what-you-made-possible-this-year",
+      "words": 2176
+    },
+    {
+      "end_bp": 6722,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Hacker News — front page",
+      "start_bp": 4457,
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "topic": "ai-ds",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "words": 1706
+    },
+    {
+      "end_bp": 7927,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Hacker News — front page",
+      "start_bp": 6722,
+      "title": "What code looks like when you're blind",
+      "topic": "ai-ds",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "words": 1509
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "Interconnects",
+      "start_bp": 7927,
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "topic": "ai-ml",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "words": 2515
+    }
+  ],
+  "date": "2026-12-20",
+  "file": "2026-12-20-sunday.epub",
+  "read_minutes": 45,
+  "sha1": "eb17aa2bfac38b28827913692ea7ea2913dfcbb9",
+  "size": 164545,
+  "title": "Morning Feed - Sunday",
+  "weekday": "sunday"
+}
