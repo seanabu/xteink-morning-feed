@@ -1,0 +1,66 @@
+{
+  "articles": [
+    {
+      "end_bp": 2107,
+      "kind": "article",
+      "read_minutes": 12,
+      "source": "One Useful Thing",
+      "start_bp": 169,
+      "title": "Machines I Built in My Sleep",
+      "topic": "ai-society",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "words": 2772
+    },
+    {
+      "end_bp": 3329,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Statistical Modeling",
+      "start_bp": 2107,
+      "title": "How the Epstein files and the Dialog invitations tell us what’s missing from Nate Silver’s theory of politics:  He had the River and the Village. He forgot the Fort.",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/21/how-the-epstein-files-and-the-dialog-invitations-tell-us-whats-missing-from-nate-silvers-theory-of-politics-he-had-the-river-and-the-village-he-forgot-the-fort/",
+      "words": 1527
+    },
+    {
+      "end_bp": 4843,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Noahpinion",
+      "start_bp": 3329,
+      "title": "The Universe has memory now",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/the-universe-has-memory-now",
+      "words": 1818
+    },
+    {
+      "end_bp": 7024,
+      "kind": "article",
+      "read_minutes": 10,
+      "source": "The Argument",
+      "start_bp": 4843,
+      "title": "Do it for the plot",
+      "topic": "politics",
+      "url": "https://www.theargumentmag.com/p/do-it-for-the-plot",
+      "words": 2346
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 16,
+      "source": "Hacker News — front page",
+      "start_bp": 7024,
+      "title": "OpenAI Voyager",
+      "topic": "ai-ds",
+      "url": "https://openai.com/index/voyager/",
+      "words": 3722
+    }
+  ],
+  "date": "2026-12-21",
+  "file": "2026-12-21-monday.epub",
+  "read_minutes": 53,
+  "sha1": "42e0755a3f4670f905c6d47759c0921b9f169558",
+  "size": 361052,
+  "title": "Morning Feed - Monday",
+  "weekday": "monday"
+}
