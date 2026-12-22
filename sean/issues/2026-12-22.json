@@ -1,0 +1,77 @@
+{
+  "articles": [
+    {
+      "end_bp": 2071,
+      "kind": "article",
+      "read_minutes": 27,
+      "source": "Derek Thompson",
+      "start_bp": 111,
+      "title": "The Greatest Story on Earth Is Missing a First Chapter",
+      "topic": "econ-politics",
+      "url": "https://www.derekthompson.org/p/nobody-knows-what-life-is",
+      "words": 6295
+    },
+    {
+      "end_bp": 2824,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Hacker News — front page",
+      "start_bp": 2071,
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "topic": "ai-ds",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "words": 1621
+    },
+    {
+      "end_bp": 3485,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Hacker News — front page",
+      "start_bp": 2824,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "topic": "ai-ds",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "words": 1584
+    },
+    {
+      "end_bp": 3902,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Statistical Modeling",
+      "start_bp": 3485,
+      "title": "What prompts did this well-known social scientist use to create this apparently AI-written paper?",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts/",
+      "words": 1302
+    },
+    {
+      "end_bp": 5051,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "The Dispatch",
+      "start_bp": 3902,
+      "title": "What Kaliningrad Sees When It Looks at Us",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-national-security/kaliningrad-russia-nato-escalation-border-poland/",
+      "words": 2482
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 72,
+      "source": "Latent Space",
+      "start_bp": 5051,
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "words": 16633
+    }
+  ],
+  "date": "2026-12-22",
+  "file": "2026-12-22-tuesday.epub",
+  "read_minutes": 130,
+  "sha1": "912ba314820e863226891eea5ab71c44f43c4adf",
+  "size": 355825,
+  "title": "Morning Feed - Tuesday",
+  "weekday": "tuesday"
+}
