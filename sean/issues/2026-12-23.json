@@ -1,0 +1,66 @@
+{
+  "articles": [
+    {
+      "end_bp": 1916,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "Astral Codex Ten",
+      "start_bp": 171,
+      "title": "The Terrible Two",
+      "topic": "essays",
+      "url": "https://www.astralcodexten.com/p/the-terrible-two",
+      "words": 2635
+    },
+    {
+      "end_bp": 4986,
+      "kind": "article",
+      "read_minutes": 19,
+      "source": "Hacker News — front page",
+      "start_bp": 1916,
+      "title": "Starship Caught",
+      "topic": "ai-ds",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "words": 4286
+    },
+    {
+      "end_bp": 7296,
+      "kind": "article",
+      "read_minutes": 10,
+      "source": "The Dispatch",
+      "start_bp": 4986,
+      "title": "Vance Dances the Populist Two-Step",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-markets/vance-populism-blame-capitalism-globalism/",
+      "words": 2365
+    },
+    {
+      "end_bp": 8946,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Hacker News — front page",
+      "start_bp": 7296,
+      "title": "Undocumented Hacker News Features",
+      "topic": "ai-ds",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "words": 2010
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Latent Space",
+      "start_bp": 8946,
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "words": 1529
+    }
+  ],
+  "date": "2026-12-23",
+  "file": "2026-12-23-wednesday.epub",
+  "read_minutes": 56,
+  "sha1": "3fc6f3a897befdb2dfcc5bb9ee3799f641174ad2",
+  "size": 455101,
+  "title": "Morning Feed - Wednesday",
+  "weekday": "wednesday"
+}
