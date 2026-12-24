@@ -1,0 +1,33 @@
+{
+  "articles": [
+    {
+      "end_bp": 7730,
+      "kind": "article",
+      "read_minutes": 14,
+      "source": "Hacker News — front page",
+      "start_bp": 68,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "topic": "ai-ds",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "words": 3273
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 13,
+      "source": "Hacker News — front page",
+      "start_bp": 7730,
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "topic": "ai-ds",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "words": 2920
+    }
+  ],
+  "date": "2026-12-24",
+  "file": "2026-12-24-thursday.epub",
+  "read_minutes": 27,
+  "sha1": "439610e6305bcf25b3bde9af3def5ed0523bfe6d",
+  "size": 112160,
+  "title": "Morning Feed - Thursday",
+  "weekday": "thursday"
+}
