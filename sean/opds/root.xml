@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:morning-feed:sean:root</id>
+  <title>Morning Feed</title>
+  <updated>2026-12-25T20:36:22Z</updated>
+  <author><name>Morning Feed</name></author>
+  <link rel="self" href="https://www.seanabu.com/xteink-morning-feed/sean/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://www.seanabu.com/xteink-morning-feed/sean/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Morning Feed - Friday</title>
+    <id>urn:morning-feed:sean:2026-12-25</id>
+    <updated>2026-12-25T20:36:22Z</updated>
+    <author><name>Fri Dec 25 · 5 articles · 1h 0m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-25</dc:issued>
+    <summary type="text">What Child Is This · How to Celebrate Black Christmas · All I want for Christmas is for you to stop judging my parenting · The Grug Brained AI-Developer: An LLM Appendix (2025) · The Grug Brained Developer (2022)</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-25-friday.epub" type="application/epub+zip" length="500251"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Thursday</title>
+    <id>urn:morning-feed:sean:2026-12-24</id>
+    <updated>2026-12-25T20:36:22Z</updated>
+    <author><name>Thu Dec 24 · 2 articles · 27 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-24</dc:issued>
+    <summary type="text">Show HN: Tracking HN sentiment on AI labs and their models · Neutrino-2: Frontier 26B Reasoning in 4.8 GB</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-24-thursday.epub" type="application/epub+zip" length="112160"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Wednesday</title>
+    <id>urn:morning-feed:sean:2026-12-23</id>
+    <updated>2026-12-25T20:36:22Z</updated>
+    <author><name>Wed Dec 23 · 5 articles · 56 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-23</dc:issued>
+    <summary type="text">The Terrible Two · Starship Caught · Vance Dances the Populist Two-Step · Undocumented Hacker News Features · OpenAI Best Practices for Persistent Mode, Skydive and Dots</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-23-wednesday.epub" type="application/epub+zip" length="455101"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Tuesday</title>
+    <id>urn:morning-feed:sean:2026-12-22</id>
+    <updated>2026-12-25T20:36:22Z</updated>
+    <author><name>Tue Dec 22 · 6 articles · 2h 10m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-22</dc:issued>
+    <summary type="text">The Greatest Story on Earth Is Missing a First Chapter · DeepSeek prices may be causing Anthropic to influence government regulations · Mistral Discovery: Frontier AI in the hands of scientists · What prompts did this well-known social scientist use to create this apparently AI-written paper? · What Kaliningrad Sees When It Looks at Us · How Y Combinator Reinvented Itself for AI | Jared Friedman, </summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-22-tuesday.epub" type="application/epub+zip" length="355825"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Monday</title>
+    <id>urn:morning-feed:sean:2026-12-21</id>
+    <updated>2026-12-25T20:36:22Z</updated>
+    <author><name>Mon Dec 21 · 5 articles · 53 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-21</dc:issued>
+    <summary type="text">Machines I Built in My Sleep · How the Epstein files and the Dialog invitations tell us what’s missing from Nate Silver’s theory of politics:  He had the River and the Village. He forgot the Fort. · The Universe has memory now · Do it for the plot · OpenAI Voyager</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-21-monday.epub" type="application/epub+zip" length="361052"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Sunday</title>
+    <id>urn:morning-feed:sean:2026-12-20</id>
+    <updated>2026-12-25T20:36:22Z</updated>
+    <author><name>Sun Dec 20 · 5 articles · 45 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-20</dc:issued>
+    <summary type="text">Who is Blacklight Science?  And the complicated links between political ideology and science reform · Thank you for powering Strength In Numbers in 2026! · TypeScript's new Content Mapper API is a big deal · What code looks like when you're blind · Anthropic’s guardrails against open science will rapidly increase AI risk</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-20-sunday.epub" type="application/epub+zip" length="164545"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Saturday</title>
+    <id>urn:morning-feed:sean:2026-12-19</id>
+    <updated>2026-12-25T20:36:22Z</updated>
+    <author><name>Sat Dec 19 · 10 articles · 1h 50m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-19</dc:issued>
+    <summary type="text">Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) · Gemini Helium · Anthropic's Rattle Language · The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology · Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap · Initial Impressions from the Gasparilla Bowl · Victory/Evening Shift Open Thread · [AINews] Live Duplex AI from OpenAI, Google, and Thinkin</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-19-saturday.epub" type="application/epub+zip" length="814015"/>
+  </entry>
+</feed>

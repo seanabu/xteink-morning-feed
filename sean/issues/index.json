@@ -1,0 +1,552 @@
+[
+  {
+    "date": "2026-12-25",
+    "weekday": "friday",
+    "title": "Morning Feed - Friday",
+    "file": "2026-12-25-friday.epub",
+    "size": 500251,
+    "sha1": "0e9e401ea6d7d3acac0201a5cd6ff837fa2b2b56",
+    "read_minutes": 60,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "What Child Is This",
+        "source": "Astral Codex Ten",
+        "topic": "essays",
+        "url": "https://www.astralcodexten.com/p/what-child-is-this",
+        "words": 3925,
+        "read_minutes": 17,
+        "start_bp": 154,
+        "end_bp": 3078
+      },
+      {
+        "kind": "article",
+        "title": "How to Celebrate Black Christmas",
+        "source": "ContrabandCamp",
+        "topic": "culture",
+        "url": "https://www.contrabandcamp.com/p/how-to-celebrate-black-christmas",
+        "words": 1812,
+        "read_minutes": 8,
+        "start_bp": 3078,
+        "end_bp": 4261
+      },
+      {
+        "kind": "article",
+        "title": "All I want for Christmas is for you to stop judging my parenting",
+        "source": "The Argument",
+        "topic": "politics",
+        "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+        "words": 2217,
+        "read_minutes": 10,
+        "start_bp": 4261,
+        "end_bp": 6017
+      },
+      {
+        "kind": "article",
+        "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+        "words": 1438,
+        "read_minutes": 6,
+        "start_bp": 6017,
+        "end_bp": 7136
+      },
+      {
+        "kind": "article",
+        "title": "The Grug Brained Developer (2022)",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://grugbrain.dev/",
+        "words": 4313,
+        "read_minutes": 19,
+        "start_bp": 7136,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "weekday": "thursday",
+    "title": "Morning Feed - Thursday",
+    "file": "2026-12-24-thursday.epub",
+    "size": 112160,
+    "sha1": "439610e6305bcf25b3bde9af3def5ed0523bfe6d",
+    "read_minutes": 27,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "words": 3273,
+        "read_minutes": 14,
+        "start_bp": 68,
+        "end_bp": 7730
+      },
+      {
+        "kind": "article",
+        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://www.fermionresearch.com/research/neutrino-2/",
+        "words": 2920,
+        "read_minutes": 13,
+        "start_bp": 7730,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "weekday": "wednesday",
+    "title": "Morning Feed - Wednesday",
+    "file": "2026-12-23-wednesday.epub",
+    "size": 455101,
+    "sha1": "3fc6f3a897befdb2dfcc5bb9ee3799f641174ad2",
+    "read_minutes": 56,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "The Terrible Two",
+        "source": "Astral Codex Ten",
+        "topic": "essays",
+        "url": "https://www.astralcodexten.com/p/the-terrible-two",
+        "words": 2635,
+        "read_minutes": 11,
+        "start_bp": 171,
+        "end_bp": 1916
+      },
+      {
+        "kind": "article",
+        "title": "Starship Caught",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "words": 4286,
+        "read_minutes": 19,
+        "start_bp": 1916,
+        "end_bp": 4986
+      },
+      {
+        "kind": "article",
+        "title": "Vance Dances the Populist Two-Step",
+        "source": "The Dispatch",
+        "topic": "politics",
+        "url": "https://thedispatch.com/newsletter/dispatch-markets/vance-populism-blame-capitalism-globalism/",
+        "words": 2365,
+        "read_minutes": 10,
+        "start_bp": 4986,
+        "end_bp": 7296
+      },
+      {
+        "kind": "article",
+        "title": "Undocumented Hacker News Features",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://github.com/minimaxir/hacker-news-undocumented",
+        "words": 2010,
+        "read_minutes": 9,
+        "start_bp": 7296,
+        "end_bp": 8946
+      },
+      {
+        "kind": "article",
+        "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+        "source": "Latent Space",
+        "topic": "ai-engineering",
+        "url": "https://latent.space/p/openai-agentic-modes/",
+        "words": 1529,
+        "read_minutes": 7,
+        "start_bp": 8946,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "weekday": "tuesday",
+    "title": "Morning Feed - Tuesday",
+    "file": "2026-12-22-tuesday.epub",
+    "size": 355825,
+    "sha1": "912ba314820e863226891eea5ab71c44f43c4adf",
+    "read_minutes": 130,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "The Greatest Story on Earth Is Missing a First Chapter",
+        "source": "Derek Thompson",
+        "topic": "econ-politics",
+        "url": "https://www.derekthompson.org/p/nobody-knows-what-life-is",
+        "words": 6295,
+        "read_minutes": 27,
+        "start_bp": 111,
+        "end_bp": 2071
+      },
+      {
+        "kind": "article",
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+        "words": 1621,
+        "read_minutes": 7,
+        "start_bp": 2071,
+        "end_bp": 2824
+      },
+      {
+        "kind": "article",
+        "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://mistral.ai/news/mistral-discovery/",
+        "words": 1584,
+        "read_minutes": 7,
+        "start_bp": 2824,
+        "end_bp": 3485
+      },
+      {
+        "kind": "article",
+        "title": "What prompts did this well-known social scientist use to create this apparently AI-written paper?",
+        "source": "Statistical Modeling",
+        "topic": "statistics",
+        "url": "https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts/",
+        "words": 1302,
+        "read_minutes": 6,
+        "start_bp": 3485,
+        "end_bp": 3902
+      },
+      {
+        "kind": "article",
+        "title": "What Kaliningrad Sees When It Looks at Us",
+        "source": "The Dispatch",
+        "topic": "politics",
+        "url": "https://thedispatch.com/newsletter/dispatch-national-security/kaliningrad-russia-nato-escalation-border-poland/",
+        "words": 2482,
+        "read_minutes": 11,
+        "start_bp": 3902,
+        "end_bp": 5051
+      },
+      {
+        "kind": "article",
+        "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+        "source": "Latent Space",
+        "topic": "ai-engineering",
+        "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        "words": 16633,
+        "read_minutes": 72,
+        "start_bp": 5051,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "weekday": "monday",
+    "title": "Morning Feed - Monday",
+    "file": "2026-12-21-monday.epub",
+    "size": 361052,
+    "sha1": "42e0755a3f4670f905c6d47759c0921b9f169558",
+    "read_minutes": 53,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "Machines I Built in My Sleep",
+        "source": "One Useful Thing",
+        "topic": "ai-society",
+        "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+        "words": 2772,
+        "read_minutes": 12,
+        "start_bp": 169,
+        "end_bp": 2107
+      },
+      {
+        "kind": "article",
+        "title": "How the Epstein files and the Dialog invitations tell us what’s missing from Nate Silver’s theory of politics:  He had the River and the Village. He forgot the Fort.",
+        "source": "Statistical Modeling",
+        "topic": "statistics",
+        "url": "https://statmodeling.stat.columbia.edu/2026/12/21/how-the-epstein-files-and-the-dialog-invitations-tell-us-whats-missing-from-nate-silvers-theory-of-politics-he-had-the-river-and-the-village-he-forgot-the-fort/",
+        "words": 1527,
+        "read_minutes": 7,
+        "start_bp": 2107,
+        "end_bp": 3329
+      },
+      {
+        "kind": "article",
+        "title": "The Universe has memory now",
+        "source": "Noahpinion",
+        "topic": "economics",
+        "url": "https://www.noahpinion.blog/p/the-universe-has-memory-now",
+        "words": 1818,
+        "read_minutes": 8,
+        "start_bp": 3329,
+        "end_bp": 4843
+      },
+      {
+        "kind": "article",
+        "title": "Do it for the plot",
+        "source": "The Argument",
+        "topic": "politics",
+        "url": "https://www.theargumentmag.com/p/do-it-for-the-plot",
+        "words": 2346,
+        "read_minutes": 10,
+        "start_bp": 4843,
+        "end_bp": 7024
+      },
+      {
+        "kind": "article",
+        "title": "OpenAI Voyager",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://openai.com/index/voyager/",
+        "words": 3722,
+        "read_minutes": 16,
+        "start_bp": 7024,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "weekday": "sunday",
+    "title": "Morning Feed - Sunday",
+    "file": "2026-12-20-sunday.epub",
+    "size": 164545,
+    "sha1": "eb17aa2bfac38b28827913692ea7ea2913dfcbb9",
+    "read_minutes": 45,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "Who is Blacklight Science?  And the complicated links between political ideology and science reform",
+        "source": "Statistical Modeling",
+        "topic": "statistics",
+        "url": "https://statmodeling.stat.columbia.edu/2026/12/20/who-is-blacklight-science-and-the-complicated-links-between-political-ideology-and-science-reform/",
+        "words": 2468,
+        "read_minutes": 11,
+        "start_bp": 216,
+        "end_bp": 2469
+      },
+      {
+        "kind": "article",
+        "title": "Thank you for powering Strength In Numbers in 2026!",
+        "source": "Strength In Numbers",
+        "topic": "politics-data",
+        "url": "https://www.gelliottmorris.com/p/what-you-made-possible-this-year",
+        "words": 2176,
+        "read_minutes": 9,
+        "start_bp": 2469,
+        "end_bp": 4457
+      },
+      {
+        "kind": "article",
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers",
+        "words": 1706,
+        "read_minutes": 7,
+        "start_bp": 4457,
+        "end_bp": 6722
+      },
+      {
+        "kind": "article",
+        "title": "What code looks like when you're blind",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://quin.fyi/posts/what-code-looks-like.html",
+        "words": 1509,
+        "read_minutes": 7,
+        "start_bp": 6722,
+        "end_bp": 7927
+      },
+      {
+        "kind": "article",
+        "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+        "source": "Interconnects",
+        "topic": "ai-ml",
+        "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+        "words": 2515,
+        "read_minutes": 11,
+        "start_bp": 7927,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "weekday": "saturday",
+    "title": "Morning Feed - Saturday",
+    "file": "2026-12-19-saturday.epub",
+    "size": 814015,
+    "sha1": "ac87113d7320a4f2b8fe860fd9f86a1ad32849f2",
+    "read_minutes": 110,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+        "source": "Hacker News — Show HN",
+        "topic": "ai-builds",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "words": 823,
+        "read_minutes": 4,
+        "start_bp": 158,
+        "end_bp": 707
+      },
+      {
+        "kind": "article",
+        "title": "Gemini Helium",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "words": 1823,
+        "read_minutes": 8,
+        "start_bp": 707,
+        "end_bp": 1372
+      },
+      {
+        "kind": "article",
+        "title": "Anthropic's Rattle Language",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://github.com/anthropics/rattle",
+        "words": 1630,
+        "read_minutes": 7,
+        "start_bp": 1372,
+        "end_bp": 1972
+      },
+      {
+        "kind": "article",
+        "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+        "source": "Latent Space",
+        "topic": "ai-engineering",
+        "url": "https://latent.space/p/databricks-unity-ontology/",
+        "words": 1117,
+        "read_minutes": 5,
+        "start_bp": 1972,
+        "end_bp": 2426
+      },
+      {
+        "kind": "article",
+        "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+        "source": "Ahead of AI",
+        "topic": "ai-ml",
+        "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+        "words": 6087,
+        "read_minutes": 26,
+        "start_bp": 2426,
+        "end_bp": 4779
+      },
+      {
+        "kind": "article",
+        "title": "Initial Impressions from the Gasparilla Bowl",
+        "source": "Roll 'Bama Roll",
+        "topic": "cfb",
+        "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/88154/alabama-football-initial-impressions-from-the-gasparilla-bowl",
+        "words": 795,
+        "read_minutes": 3,
+        "start_bp": 4779,
+        "end_bp": 4994
+      },
+      {
+        "kind": "article",
+        "title": "Victory/Evening Shift Open Thread",
+        "source": "Roll 'Bama Roll",
+        "topic": "cfb",
+        "url": "https://www.rollbamaroll.com/alabama-crimson-tide-football/88151/victory-evening-shift-open-thread",
+        "words": 617,
+        "read_minutes": 3,
+        "start_bp": 4994,
+        "end_bp": 5157
+      },
+      {
+        "kind": "article",
+        "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+        "source": "Latent Space",
+        "topic": "ai-engineering",
+        "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+        "words": 8167,
+        "read_minutes": 36,
+        "start_bp": 5157,
+        "end_bp": 8529
+      },
+      {
+        "kind": "article",
+        "title": "The internet failed as a social technology",
+        "source": "Noahpinion",
+        "topic": "economics",
+        "url": "https://www.noahpinion.blog/p/the-internet-failed-as-a-social-technology",
+        "words": 2042,
+        "read_minutes": 9,
+        "start_bp": 8529,
+        "end_bp": 9214
+      },
+      {
+        "kind": "article",
+        "title": "Let’s Not Give Turkey Our Most Advanced Fighter Jets",
+        "source": "The Dispatch",
+        "topic": "politics",
+        "url": "https://thedispatch.com/newsletter/dispatch-national-security/turkey-erdogan-g20-f35-fighter-jets-nato/",
+        "words": 2043,
+        "read_minutes": 9,
+        "start_bp": 9214,
+        "end_bp": 9922
+      },
+      {
+        "kind": "headline",
+        "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
+        "source": "NYT — Politics",
+        "topic": "news",
+        "url": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
+        "words": 30,
+        "read_minutes": 1,
+        "start_bp": 9922,
+        "end_bp": 10000
+      },
+      {
+        "kind": "headline",
+        "title": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+        "source": "NYT — Politics",
+        "topic": "news",
+        "url": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+        "words": 29,
+        "read_minutes": 1,
+        "start_bp": 9922,
+        "end_bp": 10000
+      },
+      {
+        "kind": "headline",
+        "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+        "source": "NYT — Politics",
+        "topic": "news",
+        "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+        "words": 25,
+        "read_minutes": 1,
+        "start_bp": 9922,
+        "end_bp": 10000
+      },
+      {
+        "kind": "headline",
+        "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+        "source": "NYT — Politics",
+        "topic": "news",
+        "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+        "words": 36,
+        "read_minutes": 1,
+        "start_bp": 9922,
+        "end_bp": 10000
+      },
+      {
+        "kind": "headline",
+        "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+        "source": "NYT — Politics",
+        "topic": "news",
+        "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+        "words": 18,
+        "read_minutes": 1,
+        "start_bp": 9922,
+        "end_bp": 10000
+      }
+    ]
+  }
+]
