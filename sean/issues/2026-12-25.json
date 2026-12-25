@@ -1,0 +1,66 @@
+{
+  "articles": [
+    {
+      "end_bp": 3078,
+      "kind": "article",
+      "read_minutes": 17,
+      "source": "Astral Codex Ten",
+      "start_bp": 154,
+      "title": "What Child Is This",
+      "topic": "essays",
+      "url": "https://www.astralcodexten.com/p/what-child-is-this",
+      "words": 3925
+    },
+    {
+      "end_bp": 4261,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "ContrabandCamp",
+      "start_bp": 3078,
+      "title": "How to Celebrate Black Christmas",
+      "topic": "culture",
+      "url": "https://www.contrabandcamp.com/p/how-to-celebrate-black-christmas",
+      "words": 1812
+    },
+    {
+      "end_bp": 6017,
+      "kind": "article",
+      "read_minutes": 10,
+      "source": "The Argument",
+      "start_bp": 4261,
+      "title": "All I want for Christmas is for you to stop judging my parenting",
+      "topic": "politics",
+      "url": "https://www.theargumentmag.com/p/all-i-want-for-christmas-is-for-you",
+      "words": 2217
+    },
+    {
+      "end_bp": 7136,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Hacker News — front page",
+      "start_bp": 6017,
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "topic": "ai-ds",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "words": 1438
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 19,
+      "source": "Hacker News — front page",
+      "start_bp": 7136,
+      "title": "The Grug Brained Developer (2022)",
+      "topic": "ai-ds",
+      "url": "https://grugbrain.dev/",
+      "words": 4313
+    }
+  ],
+  "date": "2026-12-25",
+  "file": "2026-12-25-friday.epub",
+  "read_minutes": 60,
+  "sha1": "0e9e401ea6d7d3acac0201a5cd6ff837fa2b2b56",
+  "size": 500251,
+  "title": "Morning Feed - Friday",
+  "weekday": "friday"
+}
