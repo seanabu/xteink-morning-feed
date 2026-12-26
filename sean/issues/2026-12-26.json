@@ -1,0 +1,44 @@
+{
+  "articles": [
+    {
+      "end_bp": 4719,
+      "kind": "article",
+      "read_minutes": 14,
+      "source": "Noahpinion",
+      "start_bp": 174,
+      "title": "Export controls can help prevent war in Asia",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
+      "words": 3306
+    },
+    {
+      "end_bp": 8376,
+      "kind": "article",
+      "read_minutes": 14,
+      "source": "Hacker News — front page",
+      "start_bp": 4719,
+      "title": "End of an Era",
+      "topic": "ai-ds",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "words": 3285
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Hacker News — front page",
+      "start_bp": 8376,
+      "title": "Challenging projects every programmer should try (2019)",
+      "topic": "ai-ds",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "words": 1402
+    }
+  ],
+  "date": "2026-12-26",
+  "file": "2026-12-26-saturday.epub",
+  "read_minutes": 34,
+  "sha1": "ef2fcdb94d5232f7ea13c4f8d216cb6970c60351",
+  "size": 172650,
+  "title": "Morning Feed - Saturday",
+  "weekday": "saturday"
+}
