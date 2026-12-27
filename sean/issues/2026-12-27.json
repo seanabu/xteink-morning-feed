@@ -1,0 +1,33 @@
+{
+  "articles": [
+    {
+      "end_bp": 5626,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Hacker News — front page",
+      "start_bp": 336,
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "topic": "ai-ds",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "words": 1681
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Hacker News — front page",
+      "start_bp": 5626,
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "topic": "ai-ds",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "words": 1781
+    }
+  ],
+  "date": "2026-12-27",
+  "file": "2026-12-27-sunday.epub",
+  "read_minutes": 15,
+  "sha1": "be7c0f083b6e8b39b98847cad22c29dedeebb097",
+  "size": 34166,
+  "title": "Morning Feed - Sunday",
+  "weekday": "sunday"
+}
