@@ -1,0 +1,66 @@
+{
+  "articles": [
+    {
+      "end_bp": 1216,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "ContrabandCamp",
+      "start_bp": 158,
+      "title": "The Kwanzaa Collection: Cops, Crack Rock and Why My Mama Doesn’t Have a Kwanzaa Cup",
+      "topic": "culture",
+      "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-cops-crack-c03",
+      "words": 1775
+    },
+    {
+      "end_bp": 2711,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Silver Bulletin",
+      "start_bp": 1216,
+      "title": "It’s going to be a long two years",
+      "topic": "politics",
+      "url": "https://www.natesilver.net/p/its-going-to-be-a-long-two-years",
+      "words": 1618
+    },
+    {
+      "end_bp": 4929,
+      "kind": "article",
+      "read_minutes": 10,
+      "source": "The Argument",
+      "start_bp": 2711,
+      "title": "The best book I hated this year",
+      "topic": "politics",
+      "url": "https://www.theargumentmag.com/p/the-best-book-i-hated-this-year",
+      "words": 2388
+    },
+    {
+      "end_bp": 8124,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Hacker News — front page",
+      "start_bp": 4929,
+      "title": "NetHack 5.0.1",
+      "topic": "ai-ds",
+      "url": "https://www.nethack.org/common/index.html",
+      "words": 1294
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 7,
+      "source": "Latent Space",
+      "start_bp": 8124,
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "words": 1573
+    }
+  ],
+  "date": "2026-12-28",
+  "file": "2026-12-28-monday.epub",
+  "read_minutes": 38,
+  "sha1": "b043bf0990fd95cd5036d55ee05078b0032ae79a",
+  "size": 332383,
+  "title": "Morning Feed - Monday",
+  "weekday": "monday"
+}
