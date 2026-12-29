@@ -1,0 +1,55 @@
+{
+  "articles": [
+    {
+      "end_bp": 1496,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "ContrabandCamp",
+      "start_bp": 135,
+      "title": "The Kwanzaa Collection: How the Grinch Stole Ujamaa",
+      "topic": "culture",
+      "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-how-the-grinch-c00",
+      "words": 2157
+    },
+    {
+      "end_bp": 5480,
+      "kind": "article",
+      "read_minutes": 19,
+      "source": "Noahpinion",
+      "start_bp": 1496,
+      "title": "“Medicare for All” is still just a slogan, not a plan",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/medicare-for-all-is-still-just-a",
+      "words": 4337
+    },
+    {
+      "end_bp": 7264,
+      "kind": "article",
+      "read_minutes": 12,
+      "source": "Hacker News — front page",
+      "start_bp": 5480,
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "topic": "ai-ds",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "words": 2706
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 15,
+      "source": "Hacker News — front page",
+      "start_bp": 7264,
+      "title": "Humane",
+      "topic": "ai-ds",
+      "url": "https://www.yanirnulman.com/humane",
+      "words": 3546
+    }
+  ],
+  "date": "2026-12-29",
+  "file": "2026-12-29-tuesday.epub",
+  "read_minutes": 55,
+  "sha1": "ce35510889a1b3788229917329f7e4d13b9faf02",
+  "size": 198784,
+  "title": "Morning Feed - Tuesday",
+  "weekday": "tuesday"
+}
