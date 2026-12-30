@@ -1,0 +1,110 @@
+{
+  "articles": [
+    {
+      "end_bp": 1280,
+      "kind": "article",
+      "read_minutes": 12,
+      "source": "ContrabandCamp",
+      "start_bp": 174,
+      "title": "The Kwanzaa Collection: The Kwanzaa Pants Fight",
+      "topic": "culture",
+      "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-the-kwanzaa-576",
+      "words": 2853
+    },
+    {
+      "end_bp": 2868,
+      "kind": "article",
+      "read_minutes": 10,
+      "source": "After Babel",
+      "start_bp": 1280,
+      "title": "A Bad Year For Social Media Companies, A Great Year For Childhood",
+      "topic": "essays",
+      "url": "https://www.afterbabel.com/p/2026-in-review",
+      "words": 2393
+    },
+    {
+      "end_bp": 3480,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Persuasion",
+      "start_bp": 2868,
+      "title": "This Isn’t How You Liberate Cubans",
+      "topic": "essays",
+      "url": "https://www.persuasion.community/p/this-isnt-how-you-liberate-cubans",
+      "words": 1099
+    },
+    {
+      "end_bp": 4708,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Hacker News — front page",
+      "start_bp": 3480,
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "topic": "ai-ds",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "words": 2064
+    },
+    {
+      "end_bp": 5714,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "The Argument",
+      "start_bp": 4708,
+      "title": "Everyone still wants a boyfriend",
+      "topic": "politics",
+      "url": "https://www.theargumentmag.com/p/everyone-still-wants-a-boyfriend",
+      "words": 2054
+    },
+    {
+      "end_bp": 6636,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "The Dispatch",
+      "start_bp": 5714,
+      "title": "Understanding the Risks of Private Equity in Your 401(k)",
+      "topic": "politics",
+      "url": "https://thedispatch.com/newsletter/dispatch-markets/private-equity-401k-risks/",
+      "words": 1793
+    },
+    {
+      "end_bp": 7405,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Hacker News — front page",
+      "start_bp": 6636,
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "topic": "ai-ds",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "words": 1332
+    },
+    {
+      "end_bp": 8851,
+      "kind": "article",
+      "read_minutes": 9,
+      "source": "Interconnects",
+      "start_bp": 7405,
+      "title": "2026 Interconnects year in review",
+      "topic": "ai-ml",
+      "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "words": 1971
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 10,
+      "source": "Simon Willison",
+      "start_bp": 8851,
+      "title": "Datasette video advent calendar retrospective",
+      "topic": "ai",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "words": 2308
+    }
+  ],
+  "date": "2026-12-30",
+  "file": "2026-12-30-wednesday.epub",
+  "read_minutes": 78,
+  "sha1": "113d3a437f3886c74286f4c4b16674ee9084fcd4",
+  "size": 606302,
+  "title": "Morning Feed - Wednesday",
+  "weekday": "wednesday"
+}
