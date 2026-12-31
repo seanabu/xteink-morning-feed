@@ -1,0 +1,77 @@
+{
+  "articles": [
+    {
+      "end_bp": 1336,
+      "kind": "article",
+      "read_minutes": 19,
+      "source": "Hyperdimensional",
+      "start_bp": 81,
+      "title": "The Time You Didn’t Hear",
+      "topic": "ai-society",
+      "url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear",
+      "words": 4431
+    },
+    {
+      "end_bp": 2201,
+      "kind": "article",
+      "read_minutes": 8,
+      "source": "Hacker News — front page",
+      "start_bp": 1336,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "topic": "ai-ds",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "words": 1882
+    },
+    {
+      "end_bp": 2615,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "ContrabandCamp",
+      "start_bp": 2201,
+      "title": "The Kwanzaa Collection: The Kuumba Cosmetologist",
+      "topic": "culture",
+      "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-the-kuumba-222",
+      "words": 1476
+    },
+    {
+      "end_bp": 3701,
+      "kind": "article",
+      "read_minutes": 15,
+      "source": "Noahpinion",
+      "start_bp": 2615,
+      "title": "Let people write with AI",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/let-people-write-with-ai",
+      "words": 3499
+    },
+    {
+      "end_bp": 4517,
+      "kind": "article",
+      "read_minutes": 11,
+      "source": "Silver Bulletin",
+      "start_bp": 3701,
+      "title": "Nobody asked for this AI future",
+      "topic": "politics",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "words": 2496
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 94,
+      "source": "Latent Space",
+      "start_bp": 4517,
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "topic": "ai-engineering",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "words": 21527
+    }
+  ],
+  "date": "2026-12-31",
+  "file": "2026-12-31-thursday.epub",
+  "read_minutes": 153,
+  "sha1": "cfe9afd0aece5ad9f3527acd927669a787dc9403",
+  "size": 430481,
+  "title": "Morning Feed - Thursday",
+  "weekday": "thursday"
+}
