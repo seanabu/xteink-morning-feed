@@ -1,0 +1,77 @@
+{
+  "articles": [
+    {
+      "end_bp": 1142,
+      "kind": "article",
+      "read_minutes": 12,
+      "source": "ContrabandCamp",
+      "start_bp": 115,
+      "title": "The Kwanzaa Collection: How I Killed the Kwanzaa Carol",
+      "topic": "culture",
+      "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-how-i-killed-774",
+      "words": 2781
+    },
+    {
+      "end_bp": 1757,
+      "kind": "article",
+      "read_minutes": 5,
+      "source": "Statistical Modeling",
+      "start_bp": 1142,
+      "title": "What we shared with the world in 2026",
+      "topic": "statistics",
+      "url": "https://statmodeling.stat.columbia.edu/2027/01/01/what-happened-in-2026/",
+      "words": 1060
+    },
+    {
+      "end_bp": 5980,
+      "kind": "article",
+      "read_minutes": 40,
+      "source": "Noahpinion",
+      "start_bp": 1757,
+      "title": "Is time on America’s side in the Taiwan Strait?",
+      "topic": "economics",
+      "url": "https://www.noahpinion.blog/p/is-time-on-americas-side-in-the-taiwan",
+      "words": 9292
+    },
+    {
+      "end_bp": 6990,
+      "kind": "article",
+      "read_minutes": 10,
+      "source": "The Argument",
+      "start_bp": 5980,
+      "title": "The last sweatshop out of Vietnam",
+      "topic": "politics",
+      "url": "https://www.theargumentmag.com/p/the-last-sweatshop-out-of-vietnam",
+      "words": 2312
+    },
+    {
+      "end_bp": 7653,
+      "kind": "article",
+      "read_minutes": 6,
+      "source": "Hacker News — front page",
+      "start_bp": 6990,
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "topic": "ai-ds",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "words": 1434
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 25,
+      "source": "Hacker News — front page",
+      "start_bp": 7653,
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "topic": "ai-ds",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "words": 5851
+    }
+  ],
+  "date": "2027-01-01",
+  "file": "2027-01-01-friday.epub",
+  "read_minutes": 98,
+  "sha1": "1a099818ff98b5645fbf627df6cc7736bd84b036",
+  "size": 492654,
+  "title": "Morning Feed - Friday",
+  "weekday": "friday"
+}
