@@ -1,0 +1,464 @@
+[
+  {
+    "date": "2027-01-02",
+    "weekday": "saturday",
+    "title": "Morning Feed - Saturday",
+    "file": "2027-01-02-saturday.epub",
+    "size": 195422,
+    "sha1": "2b1d0a0f242cdcc79b7f332f28a6d3da6da3b597",
+    "read_minutes": 78,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://spacexsi.com/legal/terms-of-service",
+        "words": 7842,
+        "read_minutes": 34,
+        "start_bp": 92,
+        "end_bp": 4061
+      },
+      {
+        "kind": "article",
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+        "words": 4965,
+        "read_minutes": 22,
+        "start_bp": 4061,
+        "end_bp": 6778
+      },
+      {
+        "kind": "article",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "source": "Simon Willison",
+        "topic": "ai",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "words": 5072,
+        "read_minutes": 22,
+        "start_bp": 6778,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "weekday": "friday",
+    "title": "Morning Feed - Friday",
+    "file": "2027-01-01-friday.epub",
+    "size": 492654,
+    "sha1": "1a099818ff98b5645fbf627df6cc7736bd84b036",
+    "read_minutes": 98,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "The Kwanzaa Collection: How I Killed the Kwanzaa Carol",
+        "source": "ContrabandCamp",
+        "topic": "culture",
+        "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-how-i-killed-774",
+        "words": 2781,
+        "read_minutes": 12,
+        "start_bp": 115,
+        "end_bp": 1142
+      },
+      {
+        "kind": "article",
+        "title": "What we shared with the world in 2026",
+        "source": "Statistical Modeling",
+        "topic": "statistics",
+        "url": "https://statmodeling.stat.columbia.edu/2027/01/01/what-happened-in-2026/",
+        "words": 1060,
+        "read_minutes": 5,
+        "start_bp": 1142,
+        "end_bp": 1757
+      },
+      {
+        "kind": "article",
+        "title": "Is time on America’s side in the Taiwan Strait?",
+        "source": "Noahpinion",
+        "topic": "economics",
+        "url": "https://www.noahpinion.blog/p/is-time-on-americas-side-in-the-taiwan",
+        "words": 9292,
+        "read_minutes": 40,
+        "start_bp": 1757,
+        "end_bp": 5980
+      },
+      {
+        "kind": "article",
+        "title": "The last sweatshop out of Vietnam",
+        "source": "The Argument",
+        "topic": "politics",
+        "url": "https://www.theargumentmag.com/p/the-last-sweatshop-out-of-vietnam",
+        "words": 2312,
+        "read_minutes": 10,
+        "start_bp": 5980,
+        "end_bp": 6990
+      },
+      {
+        "kind": "article",
+        "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+        "words": 1434,
+        "read_minutes": 6,
+        "start_bp": 6990,
+        "end_bp": 7653
+      },
+      {
+        "kind": "article",
+        "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+        "words": 5851,
+        "read_minutes": 25,
+        "start_bp": 7653,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "weekday": "thursday",
+    "title": "Morning Feed - Thursday",
+    "file": "2026-12-31-thursday.epub",
+    "size": 430481,
+    "sha1": "cfe9afd0aece5ad9f3527acd927669a787dc9403",
+    "read_minutes": 153,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "The Time You Didn’t Hear",
+        "source": "Hyperdimensional",
+        "topic": "ai-society",
+        "url": "https://www.hyperdimensional.co/p/the-time-you-didnt-hear",
+        "words": 4431,
+        "read_minutes": 19,
+        "start_bp": 81,
+        "end_bp": 1336
+      },
+      {
+        "kind": "article",
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "words": 1882,
+        "read_minutes": 8,
+        "start_bp": 1336,
+        "end_bp": 2201
+      },
+      {
+        "kind": "article",
+        "title": "The Kwanzaa Collection: The Kuumba Cosmetologist",
+        "source": "ContrabandCamp",
+        "topic": "culture",
+        "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-the-kuumba-222",
+        "words": 1476,
+        "read_minutes": 6,
+        "start_bp": 2201,
+        "end_bp": 2615
+      },
+      {
+        "kind": "article",
+        "title": "Let people write with AI",
+        "source": "Noahpinion",
+        "topic": "economics",
+        "url": "https://www.noahpinion.blog/p/let-people-write-with-ai",
+        "words": 3499,
+        "read_minutes": 15,
+        "start_bp": 2615,
+        "end_bp": 3701
+      },
+      {
+        "kind": "article",
+        "title": "Nobody asked for this AI future",
+        "source": "Silver Bulletin",
+        "topic": "politics",
+        "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+        "words": 2496,
+        "read_minutes": 11,
+        "start_bp": 3701,
+        "end_bp": 4517
+      },
+      {
+        "kind": "article",
+        "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+        "source": "Latent Space",
+        "topic": "ai-engineering",
+        "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+        "words": 21527,
+        "read_minutes": 94,
+        "start_bp": 4517,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "weekday": "wednesday",
+    "title": "Morning Feed - Wednesday",
+    "file": "2026-12-30-wednesday.epub",
+    "size": 606302,
+    "sha1": "113d3a437f3886c74286f4c4b16674ee9084fcd4",
+    "read_minutes": 78,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "The Kwanzaa Collection: The Kwanzaa Pants Fight",
+        "source": "ContrabandCamp",
+        "topic": "culture",
+        "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-the-kwanzaa-576",
+        "words": 2853,
+        "read_minutes": 12,
+        "start_bp": 174,
+        "end_bp": 1280
+      },
+      {
+        "kind": "article",
+        "title": "A Bad Year For Social Media Companies, A Great Year For Childhood",
+        "source": "After Babel",
+        "topic": "essays",
+        "url": "https://www.afterbabel.com/p/2026-in-review",
+        "words": 2393,
+        "read_minutes": 10,
+        "start_bp": 1280,
+        "end_bp": 2868
+      },
+      {
+        "kind": "article",
+        "title": "This Isn’t How You Liberate Cubans",
+        "source": "Persuasion",
+        "topic": "essays",
+        "url": "https://www.persuasion.community/p/this-isnt-how-you-liberate-cubans",
+        "words": 1099,
+        "read_minutes": 5,
+        "start_bp": 2868,
+        "end_bp": 3480
+      },
+      {
+        "kind": "article",
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "words": 2064,
+        "read_minutes": 9,
+        "start_bp": 3480,
+        "end_bp": 4708
+      },
+      {
+        "kind": "article",
+        "title": "Everyone still wants a boyfriend",
+        "source": "The Argument",
+        "topic": "politics",
+        "url": "https://www.theargumentmag.com/p/everyone-still-wants-a-boyfriend",
+        "words": 2054,
+        "read_minutes": 9,
+        "start_bp": 4708,
+        "end_bp": 5714
+      },
+      {
+        "kind": "article",
+        "title": "Understanding the Risks of Private Equity in Your 401(k)",
+        "source": "The Dispatch",
+        "topic": "politics",
+        "url": "https://thedispatch.com/newsletter/dispatch-markets/private-equity-401k-risks/",
+        "words": 1793,
+        "read_minutes": 8,
+        "start_bp": 5714,
+        "end_bp": 6636
+      },
+      {
+        "kind": "article",
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "words": 1332,
+        "read_minutes": 6,
+        "start_bp": 6636,
+        "end_bp": 7405
+      },
+      {
+        "kind": "article",
+        "title": "2026 Interconnects year in review",
+        "source": "Interconnects",
+        "topic": "ai-ml",
+        "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+        "words": 1971,
+        "read_minutes": 9,
+        "start_bp": 7405,
+        "end_bp": 8851
+      },
+      {
+        "kind": "article",
+        "title": "Datasette video advent calendar retrospective",
+        "source": "Simon Willison",
+        "topic": "ai",
+        "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+        "words": 2308,
+        "read_minutes": 10,
+        "start_bp": 8851,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "weekday": "tuesday",
+    "title": "Morning Feed - Tuesday",
+    "file": "2026-12-29-tuesday.epub",
+    "size": 198784,
+    "sha1": "ce35510889a1b3788229917329f7e4d13b9faf02",
+    "read_minutes": 55,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "The Kwanzaa Collection: How the Grinch Stole Ujamaa",
+        "source": "ContrabandCamp",
+        "topic": "culture",
+        "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-how-the-grinch-c00",
+        "words": 2157,
+        "read_minutes": 9,
+        "start_bp": 135,
+        "end_bp": 1496
+      },
+      {
+        "kind": "article",
+        "title": "“Medicare for All” is still just a slogan, not a plan",
+        "source": "Noahpinion",
+        "topic": "economics",
+        "url": "https://www.noahpinion.blog/p/medicare-for-all-is-still-just-a",
+        "words": 4337,
+        "read_minutes": 19,
+        "start_bp": 1496,
+        "end_bp": 5480
+      },
+      {
+        "kind": "article",
+        "title": "The recovery of the Morris Worm's original source code, after 38 years",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+        "words": 2706,
+        "read_minutes": 12,
+        "start_bp": 5480,
+        "end_bp": 7264
+      },
+      {
+        "kind": "article",
+        "title": "Humane",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://www.yanirnulman.com/humane",
+        "words": 3546,
+        "read_minutes": 15,
+        "start_bp": 7264,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "weekday": "monday",
+    "title": "Morning Feed - Monday",
+    "file": "2026-12-28-monday.epub",
+    "size": 332383,
+    "sha1": "b043bf0990fd95cd5036d55ee05078b0032ae79a",
+    "read_minutes": 38,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "The Kwanzaa Collection: Cops, Crack Rock and Why My Mama Doesn’t Have a Kwanzaa Cup",
+        "source": "ContrabandCamp",
+        "topic": "culture",
+        "url": "https://www.contrabandcamp.com/p/the-kwanzaa-collection-cops-crack-c03",
+        "words": 1775,
+        "read_minutes": 8,
+        "start_bp": 158,
+        "end_bp": 1216
+      },
+      {
+        "kind": "article",
+        "title": "It’s going to be a long two years",
+        "source": "Silver Bulletin",
+        "topic": "politics",
+        "url": "https://www.natesilver.net/p/its-going-to-be-a-long-two-years",
+        "words": 1618,
+        "read_minutes": 7,
+        "start_bp": 1216,
+        "end_bp": 2711
+      },
+      {
+        "kind": "article",
+        "title": "The best book I hated this year",
+        "source": "The Argument",
+        "topic": "politics",
+        "url": "https://www.theargumentmag.com/p/the-best-book-i-hated-this-year",
+        "words": 2388,
+        "read_minutes": 10,
+        "start_bp": 2711,
+        "end_bp": 4929
+      },
+      {
+        "kind": "article",
+        "title": "NetHack 5.0.1",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://www.nethack.org/common/index.html",
+        "words": 1294,
+        "read_minutes": 6,
+        "start_bp": 4929,
+        "end_bp": 8124
+      },
+      {
+        "kind": "article",
+        "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+        "source": "Latent Space",
+        "topic": "ai-engineering",
+        "url": "https://latent.space/p/ai-media-2026/",
+        "words": 1573,
+        "read_minutes": 7,
+        "start_bp": 8124,
+        "end_bp": 10000
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "weekday": "sunday",
+    "title": "Morning Feed - Sunday",
+    "file": "2026-12-27-sunday.epub",
+    "size": 34166,
+    "sha1": "be7c0f083b6e8b39b98847cad22c29dedeebb097",
+    "read_minutes": 15,
+    "articles": [
+      {
+        "kind": "article",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "words": 1681,
+        "read_minutes": 7,
+        "start_bp": 336,
+        "end_bp": 5626
+      },
+      {
+        "kind": "article",
+        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "source": "Hacker News — front page",
+        "topic": "ai-ds",
+        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+        "words": 1781,
+        "read_minutes": 8,
+        "start_bp": 5626,
+        "end_bp": 10000
+      }
+    ]
+  }
+]

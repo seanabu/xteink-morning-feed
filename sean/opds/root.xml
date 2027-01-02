@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:morning-feed:sean:root</id>
+  <title>Morning Feed</title>
+  <updated>2027-01-02T18:59:19Z</updated>
+  <author><name>Morning Feed</name></author>
+  <link rel="self" href="https://www.seanabu.com/xteink-morning-feed/sean/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://www.seanabu.com/xteink-morning-feed/sean/opds/root.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Morning Feed - Saturday</title>
+    <id>urn:morning-feed:sean:2027-01-02</id>
+    <updated>2027-01-02T18:59:19Z</updated>
+    <author><name>Sat Jan 2 · 3 articles · 1h 18m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2027-01-02</dc:issued>
+    <summary type="text">Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work · Blood language: More sweat and tears than proper benchmarking · 2026 in LLMs: The year of tools in a loop</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2027-01-02-saturday.epub" type="application/epub+zip" length="195422"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Friday</title>
+    <id>urn:morning-feed:sean:2027-01-01</id>
+    <updated>2027-01-02T18:59:19Z</updated>
+    <author><name>Fri Jan 1 · 6 articles · 1h 38m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2027-01-01</dc:issued>
+    <summary type="text">The Kwanzaa Collection: How I Killed the Kwanzaa Carol · What we shared with the world in 2026 · Is time on America’s side in the Taiwan Strait? · The last sweatshop out of Vietnam · Dow dumped record amount of likely cancer-causing toxin into Mississippi River · A toy phone sold on Amazon had a hidden program in it to check in and send texts</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2027-01-01-friday.epub" type="application/epub+zip" length="492654"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Thursday</title>
+    <id>urn:morning-feed:sean:2026-12-31</id>
+    <updated>2027-01-02T18:59:19Z</updated>
+    <author><name>Thu Dec 31 · 6 articles · 2h 33m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-31</dc:issued>
+    <summary type="text">The Time You Didn’t Hear · ChatGPT Desktop uploads local code with training and analytics off · The Kwanzaa Collection: The Kuumba Cosmetologist · Let people write with AI · Nobody asked for this AI future · How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-31-thursday.epub" type="application/epub+zip" length="430481"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Wednesday</title>
+    <id>urn:morning-feed:sean:2026-12-30</id>
+    <updated>2027-01-02T18:59:19Z</updated>
+    <author><name>Wed Dec 30 · 9 articles · 1h 18m</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-30</dc:issued>
+    <summary type="text">The Kwanzaa Collection: The Kwanzaa Pants Fight · A Bad Year For Social Media Companies, A Great Year For Childhood · This Isn’t How You Liberate Cubans · A 26-year-old glibc bug that gives you root without a password · Everyone still wants a boyfriend · Understanding the Risks of Private Equity in Your 401(k) · Happy 17th Birthday to Krebsonsecurity.com · 2026 Interconnects year in review · Datas</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-30-wednesday.epub" type="application/epub+zip" length="606302"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Tuesday</title>
+    <id>urn:morning-feed:sean:2026-12-29</id>
+    <updated>2027-01-02T18:59:19Z</updated>
+    <author><name>Tue Dec 29 · 4 articles · 55 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-29</dc:issued>
+    <summary type="text">The Kwanzaa Collection: How the Grinch Stole Ujamaa · “Medicare for All” is still just a slogan, not a plan · The recovery of the Morris Worm's original source code, after 38 years · Humane</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-29-tuesday.epub" type="application/epub+zip" length="198784"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Monday</title>
+    <id>urn:morning-feed:sean:2026-12-28</id>
+    <updated>2027-01-02T18:59:19Z</updated>
+    <author><name>Mon Dec 28 · 5 articles · 38 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-28</dc:issued>
+    <summary type="text">The Kwanzaa Collection: Cops, Crack Rock and Why My Mama Doesn’t Have a Kwanzaa Cup · It’s going to be a long two years · The best book I hated this year · NetHack 5.0.1 · AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-28-monday.epub" type="application/epub+zip" length="332383"/>
+  </entry>
+  <entry>
+    <title>Morning Feed - Sunday</title>
+    <id>urn:morning-feed:sean:2026-12-27</id>
+    <updated>2027-01-02T18:59:19Z</updated>
+    <author><name>Sun Dec 27 · 2 articles · 15 min</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-27</dc:issued>
+    <summary type="text">Frontier AI arrives in laptop-sized open models approximately 11 months later · Filling arbitrary shapes with non-overlapping procedural floral patterns</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://www.seanabu.com/xteink-morning-feed/sean/issues/2026-12-27-sunday.epub" type="application/epub+zip" length="34166"/>
+  </entry>
+</feed>
