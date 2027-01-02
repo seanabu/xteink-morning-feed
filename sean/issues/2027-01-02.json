@@ -1,0 +1,44 @@
+{
+  "articles": [
+    {
+      "end_bp": 4061,
+      "kind": "article",
+      "read_minutes": 34,
+      "source": "Hacker News — front page",
+      "start_bp": 92,
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "topic": "ai-ds",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "words": 7842
+    },
+    {
+      "end_bp": 6778,
+      "kind": "article",
+      "read_minutes": 22,
+      "source": "Hacker News — front page",
+      "start_bp": 4061,
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "topic": "ai-ds",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "words": 4965
+    },
+    {
+      "end_bp": 10000,
+      "kind": "article",
+      "read_minutes": 22,
+      "source": "Simon Willison",
+      "start_bp": 6778,
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "topic": "ai",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "words": 5072
+    }
+  ],
+  "date": "2027-01-02",
+  "file": "2027-01-02-saturday.epub",
+  "read_minutes": 78,
+  "sha1": "2b1d0a0f242cdcc79b7f332f28a6d3da6da3b597",
+  "size": 195422,
+  "title": "Morning Feed - Saturday",
+  "weekday": "saturday"
+}
